@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/url_shorteners.txt",
-    "syncedAt": "2026-11-30T10:40:46.842Z",
+    "syncedAt": "2026-11-30T18:47:00.885Z",
     "role": "url_shorteners",
     "description": "URL shorteners that can mask phishing destinations",
-    "count": 358
+    "count": 359
   },
   "entries": [
     "1in.me",
@@ -198,6 +198,7 @@
     "profile.to",
     "qicute.com",
     "qlnk.net",
+    "qr-codes.io",
     "qr.coffee",
     "qr.fm",
     "qrco.de",
