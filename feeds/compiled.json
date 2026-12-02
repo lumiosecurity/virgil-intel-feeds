@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "compiledAt": "2026-12-01T18:09:28.464Z",
+    "compiledAt": "2026-12-02T23:24:57.363Z",
     "sources": [
       "https://github.com/sublime-security/static-files/blob/master/suspicious_tlds.txt",
       "https://github.com/sublime-security/static-files/blob/master/free_subdomain_hosts.txt",
@@ -1626,6 +1626,7 @@
     "cutt.ly",
     "cuturl.com",
     "cuty.io",
+    "da.gd",
     "dalt.in",
     "dcv.ms",
     "decenturl.com",
@@ -1698,6 +1699,7 @@
     "jijr.com",
     "jmp2.net",
     "just.as",
+    "kay.ac",
     "kissa.be",
     "kl.am",
     "klck.me",
@@ -1931,6 +1933,7 @@
     "zi.pe",
     "zipmyurl.com",
     "zpr.io",
+    "zws.im",
     "zz.gd"
   ],
   "disposableEmail": [

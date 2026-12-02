@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/url_shorteners.txt",
-    "syncedAt": "2026-12-01T18:09:26.132Z",
+    "syncedAt": "2026-12-02T23:24:54.909Z",
     "role": "url_shorteners",
     "description": "URL shorteners that can mask phishing destinations",
-    "count": 359
+    "count": 362
   },
   "entries": [
     "1in.me",
@@ -60,6 +60,7 @@
     "cutt.ly",
     "cuturl.com",
     "cuty.io",
+    "da.gd",
     "dalt.in",
     "dcv.ms",
     "decenturl.com",
@@ -132,6 +133,7 @@
     "jijr.com",
     "jmp2.net",
     "just.as",
+    "kay.ac",
     "kissa.be",
     "kl.am",
     "klck.me",
@@ -365,6 +367,7 @@
     "zi.pe",
     "zipmyurl.com",
     "zpr.io",
+    "zws.im",
     "zz.gd"
   ]
 }
