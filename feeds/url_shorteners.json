@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/url_shorteners.txt",
-    "syncedAt": "2026-12-08T12:26:41.199Z",
+    "syncedAt": "2026-12-09T13:46:42.360Z",
     "role": "url_shorteners",
     "description": "URL shorteners that can mask phishing destinations",
-    "count": 362
+    "count": 363
   },
   "entries": [
     "1in.me",
@@ -26,6 +26,7 @@
     "abre.ai",
     "acesse.dev",
     "acesse.one",
+    "acorturl.com",
     "adjix.com",
     "alturl.com",
     "amlink.pro",

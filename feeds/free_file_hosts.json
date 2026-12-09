@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/free_file_hosts.txt",
-    "syncedAt": "2026-12-08T12:26:41.027Z",
+    "syncedAt": "2026-12-09T13:46:42.224Z",
     "role": "free_file_hosts",
     "description": "Sites allowing anyone to upload and serve files publicly",
-    "count": 211
+    "count": 212
   },
   "entries": [
     "0x0.st",
@@ -117,6 +117,7 @@
     "idrive.com",
     "image2url.com",
     "indd.adobe.com",
+    "ionoscloud.com",
     "issuu.com",
     "isu.pub",
     "jottacloud.com",

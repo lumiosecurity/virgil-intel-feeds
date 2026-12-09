@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/suspicious_tlds.txt",
-    "syncedAt": "2026-12-08T12:26:40.489Z",
+    "syncedAt": "2026-12-09T13:46:41.905Z",
     "role": "tld_risk",
     "description": "TLDs frequently abused, free to register, or rarely used legitimately",
-    "count": 144,
+    "count": 145,
     "defaultWeight": 0.2
   },
   "entries": [
@@ -57,6 +57,7 @@
     "free",
     "fun",
     "ga",
+    "garden",
     "gdn",
     "gf",
     "gq",

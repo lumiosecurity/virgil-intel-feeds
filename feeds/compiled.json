@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "compiledAt": "2026-12-08T12:26:44.084Z",
+    "compiledAt": "2026-12-09T13:46:44.709Z",
     "sources": [
       "https://github.com/sublime-security/static-files/blob/master/suspicious_tlds.txt",
       "https://github.com/sublime-security/static-files/blob/master/free_subdomain_hosts.txt",
@@ -66,6 +66,7 @@
     ".free": 0.2,
     ".fun": 0.2,
     ".ga": 0.2,
+    ".garden": 0.2,
     ".gdn": 0.2,
     ".gf": 0.2,
     ".gq": 0.2,
@@ -1273,6 +1274,7 @@
     "idrive.com",
     "image2url.com",
     "indd.adobe.com",
+    "ionoscloud.com",
     "jottacloud.com",
     "jumpshare.com",
     "kiwi6.com",
@@ -1470,6 +1472,7 @@
     "idrive.com",
     "image2url.com",
     "indd.adobe.com",
+    "ionoscloud.com",
     "issuu.com",
     "isu.pub",
     "jottacloud.com",
@@ -1592,6 +1595,7 @@
     "abre.ai",
     "acesse.dev",
     "acesse.one",
+    "acorturl.com",
     "adjix.com",
     "alturl.com",
     "amlink.pro",
