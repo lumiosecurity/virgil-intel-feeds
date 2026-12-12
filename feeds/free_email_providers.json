@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/free_email_providers.txt",
-    "syncedAt": "2026-12-11T17:12:34.813Z",
+    "syncedAt": "2026-12-12T16:07:46.551Z",
     "role": "free_email",
     "description": "Free email providers — suspicious as credential form POST destinations",
-    "count": 22588
+    "count": 22587
   },
   "entries": [
     "0-00.usa.cc",
@@ -6156,7 +6156,6 @@
     "easymeat.co.uk",
     "easynetwork.info",
     "easypeezy.co.uk",
-    "easypost.com",
     "easyrider.co.uk",
     "easytrashmail.com",
     "eatfootball.co.uk",

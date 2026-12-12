@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "compiledAt": "2026-12-11T17:12:35.460Z",
+    "compiledAt": "2026-12-12T16:07:47.318Z",
     "sources": [
       "https://github.com/sublime-security/static-files/blob/master/suspicious_tlds.txt",
       "https://github.com/sublime-security/static-files/blob/master/free_subdomain_hosts.txt",
@@ -1208,6 +1208,7 @@
     "blob.core.windows.net",
     "box.com",
     "bunkr.site",
+    "bunnycdn.com",
     "catbox.moe",
     "cdn.discordapp.com",
     "cdn.fbsbx.com",
@@ -1399,6 +1400,7 @@
     "box.com",
     "buildin.ai",
     "bunkr.site",
+    "bunnycdn.com",
     "canva.com",
     "catbox.moe",
     "cdn.discordapp.com",
@@ -1826,6 +1828,7 @@
     "shrunkin.com",
     "shw.me",
     "simurl.com",
+    "smallurl.nl",
     "sn.im",
     "snip.ly",
     "snipr.com",
@@ -18616,7 +18619,6 @@
     "easymeat.co.uk",
     "easynetwork.info",
     "easypeezy.co.uk",
-    "easypost.com",
     "easyrider.co.uk",
     "easytrashmail.com",
     "eatfootball.co.uk",

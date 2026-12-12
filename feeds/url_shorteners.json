@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/url_shorteners.txt",
-    "syncedAt": "2026-12-11T17:12:32.960Z",
+    "syncedAt": "2026-12-12T16:07:45.064Z",
     "role": "url_shorteners",
     "description": "URL shorteners that can mask phishing destinations",
-    "count": 363
+    "count": 364
   },
   "entries": [
     "1in.me",
@@ -257,6 +257,7 @@
     "shrunkin.com",
     "shw.me",
     "simurl.com",
+    "smallurl.nl",
     "sn.im",
     "snip.ly",
     "snipr.com",

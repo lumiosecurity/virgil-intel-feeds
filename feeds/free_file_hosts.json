@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/free_file_hosts.txt",
-    "syncedAt": "2026-12-11T17:12:32.845Z",
+    "syncedAt": "2026-12-12T16:07:44.927Z",
     "role": "free_file_hosts",
     "description": "Sites allowing anyone to upload and serve files publicly",
-    "count": 212
+    "count": 213
   },
   "entries": [
     "0x0.st",
@@ -44,6 +44,7 @@
     "box.com",
     "buildin.ai",
     "bunkr.site",
+    "bunnycdn.com",
     "canva.com",
     "catbox.moe",
     "cdn.discordapp.com",
