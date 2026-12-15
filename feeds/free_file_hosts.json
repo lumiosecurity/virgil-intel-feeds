@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/free_file_hosts.txt",
-    "syncedAt": "2026-12-15T01:03:17.999Z",
+    "syncedAt": "2026-12-15T20:55:04.016Z",
     "role": "free_file_hosts",
     "description": "Sites allowing anyone to upload and serve files publicly",
-    "count": 214
+    "count": 218
   },
   "entries": [
     "0x0.st",
@@ -56,6 +56,7 @@
     "cloudflarestorage.com",
     "cloudup.com",
     "coda.io",
+    "commondatastorage.googleapis.com",
     "contabostorage.com",
     "cryptpad.fr",
     "curipod.com",
@@ -118,6 +119,7 @@
     "iceiy.com",
     "idrive.com",
     "image2url.com",
+    "imagekit.io",
     "indd.adobe.com",
     "ionoscloud.com",
     "issuu.com",
@@ -136,6 +138,7 @@
     "linodeobjects.com",
     "litterbox.catbox.moe",
     "livedrive.com",
+    "media.milanote.com",
     "mediafire.com",
     "mega.nz",
     "megafileupload.com",
@@ -220,6 +223,7 @@
     "wixsite.com",
     "workflowy.com",
     "xara.com",
+    "yandexcloud.net",
     "zippyshare.com"
   ]
 }

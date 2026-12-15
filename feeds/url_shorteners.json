@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/url_shorteners.txt",
-    "syncedAt": "2026-12-15T01:03:18.123Z",
+    "syncedAt": "2026-12-15T20:55:04.172Z",
     "role": "url_shorteners",
     "description": "URL shorteners that can mask phishing destinations",
-    "count": 364
+    "count": 369
   },
   "entries": [
     "1in.me",
@@ -152,6 +152,7 @@
     "linkbun.ch",
     "linkfollowservice.com",
     "linkify.ru",
+    "linkinks.de",
     "linkly.link",
     "linksrtnr.com",
     "linkurl.pk",
@@ -176,6 +177,7 @@
     "minurl.fr",
     "mjt.lu",
     "moourl.com",
+    "myip.kr",
     "myqrcode.mobi",
     "myurl.in",
     "n9.cl",
@@ -205,6 +207,7 @@
     "qr.coffee",
     "qr.fm",
     "qrco.de",
+    "qrcodes.pro",
     "qrkit.co",
     "qrsu.io",
     "qti.ai",
@@ -271,6 +274,7 @@
     "sturly.com",
     "su.pr",
     "surl.li",
+    "sw.run",
     "t.co",
     "t.ly",
     "t2m.io",
@@ -333,6 +337,7 @@
     "urlpire.com",
     "urlr.me",
     "urls.fr",
+    "urlvanish.com",
     "urlx.ie",
     "urlx.org",
     "urlz.fr",
