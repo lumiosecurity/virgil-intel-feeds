@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "compiledAt": "2026-12-14T16:25:36.343Z",
+    "compiledAt": "2026-12-15T01:03:20.343Z",
     "sources": [
       "https://github.com/sublime-security/static-files/blob/master/suspicious_tlds.txt",
       "https://github.com/sublime-security/static-files/blob/master/free_subdomain_hosts.txt",
@@ -1226,6 +1226,7 @@
     "dailyuploads.net",
     "datafilehost.com",
     "depositfiles.com",
+    "docdroid.net",
     "docs.google.com",
     "docs.zoom.us",
     "docsend.com",
@@ -1422,6 +1423,7 @@
     "datafilehost.com",
     "depositfiles.com",
     "digitaloceanspaces.com",
+    "docdroid.net",
     "docs.google.com",
     "docs.zoom.us",
     "docsend.com",

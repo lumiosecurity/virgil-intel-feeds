@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/free_file_hosts.txt",
-    "syncedAt": "2026-12-14T16:25:33.968Z",
+    "syncedAt": "2026-12-15T01:03:17.999Z",
     "role": "free_file_hosts",
     "description": "Sites allowing anyone to upload and serve files publicly",
-    "count": 213
+    "count": 214
   },
   "entries": [
     "0x0.st",
@@ -66,6 +66,7 @@
     "datafilehost.com",
     "depositfiles.com",
     "digitaloceanspaces.com",
+    "docdroid.net",
     "docs.google.com",
     "docs.zoom.us",
     "docsend.com",
