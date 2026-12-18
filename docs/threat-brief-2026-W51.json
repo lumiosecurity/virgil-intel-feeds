@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generated_at": "2026-12-12T07:56:41.416Z",
+  "generated_at": "2026-12-18T20:13:44.794Z",
   "total_detections": 0,
   "prev_week_detections": 0,
   "top_brands": [],
@@ -9,7 +9,7 @@
       "Total queries executed": 1,
       "Rows read": 2,
       "Rows written": 0,
-      "Database size (MB)": "154.52"
+      "Database size (MB)": "156.17"
     }
   ],
   "tld_abuse": [],
