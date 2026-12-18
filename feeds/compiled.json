@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "compiledAt": "2026-12-17T07:49:47.398Z",
+    "compiledAt": "2026-12-18T07:23:34.725Z",
     "sources": [
       "https://github.com/sublime-security/static-files/blob/master/suspicious_tlds.txt",
       "https://github.com/sublime-security/static-files/blob/master/free_subdomain_hosts.txt",
