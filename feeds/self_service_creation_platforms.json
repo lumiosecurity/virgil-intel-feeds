@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/self_service_creation_platform_domains.txt",
-    "syncedAt": "2026-12-18T07:23:31.444Z",
+    "syncedAt": "2026-12-19T07:04:52.612Z",
     "role": "free_subdomain_hosts",
     "description": "Self-service website creation platforms where anyone can host content",
-    "count": 213
+    "count": 215
   },
   "entries": [
     "ac-page.com",
@@ -12,6 +12,7 @@
     "addevent.com",
     "aidaform.com",
     "airtable.com",
+    "amplify.app",
     "amplifyapp.com",
     "anygen.io",
     "api.docparser.com",
@@ -109,6 +110,7 @@
     "framer.media",
     "framer.website",
     "freshdesk.com",
+    "frontkb.com",
     "gamma.app",
     "getoutline.com",
     "glide.page",

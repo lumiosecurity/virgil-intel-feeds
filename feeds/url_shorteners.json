@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://github.com/sublime-security/static-files/blob/master/url_shorteners.txt",
-    "syncedAt": "2026-12-18T07:23:31.739Z",
+    "syncedAt": "2026-12-19T07:04:52.840Z",
     "role": "url_shorteners",
     "description": "URL shorteners that can mask phishing destinations",
-    "count": 369
+    "count": 371
   },
   "entries": [
     "1in.me",
@@ -32,6 +32,7 @@
     "amlink.pro",
     "artist.link",
     "atu.ca",
+    "avs.io",
     "azr.link",
     "b.link",
     "b23.ru",
@@ -94,6 +95,7 @@
     "flowto.it",
     "fly2.ws",
     "fon.gs",
+    "forms.gle",
     "fwd4.me",
     "geno.link",
     "gl.am",
