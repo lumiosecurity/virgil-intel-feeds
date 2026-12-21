@@ -12,189 +12,189 @@
   "wellsfargo": {
     "domain": "wellsfargo.com",
     "loginUrl": "https://connect.secure.wellsfargo.com/auth/login/present",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/auth/static/scripts/adrum-ext.8ad16b8375327e66a32816a8ad7be617.js",
         "type": "script",
         "sha256": "5cf8592f9bed352efc158a4675cff7bd24aa338934ed4ed3ec22aa073d9849c6",
         "normalizedSha256": "421ef3fb57cf5d99d27812e18f0ef2f07ea9a9c02beae775cbaa98b3af4db2b3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/auth/static/scripts/adrum-ext.js",
         "type": "script",
         "sha256": "7642b27cb76cc34ab04df9ffd5a84a36297cddf20e4a3c797bb3264efb81610b",
         "normalizedSha256": "ce84321521e943da7cf32aedf420f4e1862b7d1f702c832e3636c5eb2fe4e752",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/auth/static/ui/loginaltsignon/26.12.00/public/js/runtime.4efc1314ef56f5c4cc68.js",
+        "path": "/auth/static/ui/loginaltsignon/support/26.12.00/public/js/runtime.94bd6cdc4789a810997c.js",
         "type": "script",
-        "sha256": "8b7006ac176cce71a81415a819446e74c01f8b7900c7188aedda472c7893bd45",
-        "normalizedSha256": "8b7006ac176cce71a81415a819446e74c01f8b7900c7188aedda472c7893bd45",
-        "capturedAt": "2026-12-13"
+        "sha256": "41d2493c30bd011dcee163971b3a21979156a810a0fc3ea6ce261b0cb1e1d849",
+        "normalizedSha256": "41d2493c30bd011dcee163971b3a21979156a810a0fc3ea6ce261b0cb1e1d849",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/auth/login/present",
         "type": "script",
-        "sha256": "a1266a1fe9d9b32f5f2d342ebb5e15f35c8f4516970988c2096d6feaafe1f3b7",
-        "normalizedSha256": "32753fa0e4fe453f1e260ff14f5f63d26dd664cd13d9c26bdd5d738ea3fcf79d",
-        "capturedAt": "2026-12-13"
+        "sha256": "12dc68015ba398ca77d91b3d5496f20ca2995669535329c38b6f22f42f6a54e8",
+        "normalizedSha256": "34ddb0b1b04db5a2fd8027c819ef0557a05119eff38595fae1ea1f0cf8dea1c8",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/auth/static/prefs/login-userprefs.min.js",
         "type": "script",
         "sha256": "b63b04b17535a2906bbed3d0a8437a023537cdc02a92c58e6b05ce764461911a",
         "normalizedSha256": "3fb1d9ff285263cdf5ed2d6ff72d63269d800c82e723b04f75e3b8b4f317c8ef",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "coinbase": {
     "domain": "coinbase.com",
     "loginUrl": "https://login.coinbase.com/",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/ct.js",
         "type": "script",
         "sha256": "b25cc4b7066d2d50d83686ab318d3eb76f2cadec12f335a5064eecefe87bed40",
         "normalizedSha256": "b25cc4b7066d2d50d83686ab318d3eb76f2cadec12f335a5064eecefe87bed40",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/assets/a_CwgD67-S.css",
         "type": "stylesheet",
         "sha256": "d52e606f09f75d684958ee4240b10b7a3c71f11042402ee221bdd10dac34976f",
         "normalizedSha256": "7be422794895fbe5e185b2b849f826120cff069b75b14beaa28224140da6b3e3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "capitalone": {
     "domain": "capitalone.com",
     "loginUrl": "https://verified.capitalone.com/auth/signin",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/assets/enterprise/js/cp_common.js",
         "type": "script",
-        "sha256": "05437c49a2eed2800a17e2c096f861897313f6c0df2ea2b0434014680f2596e5",
-        "normalizedSha256": "2dd39401fbc2376dad27e244fe04758a6f095e5a8504d158698de8a0a01f0d39",
-        "capturedAt": "2026-12-13"
+        "sha256": "e1adb7fdfe1f0b7a5a32e4b1869d8f4246c53032312aab8bfc1936b503532ae8",
+        "normalizedSha256": "2c502da743f15dbf24ada088114504658f97a79130eb45447514ad45d0b9801b",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/auth/assets/js/smartBanner.js",
         "type": "script",
         "sha256": "61d8924c6bb0db148ea7176b29051dd825142229251ae754e05be84073425d46",
         "normalizedSha256": "c408283bf1301047aa17da6bb2b1a349fd4617fda050a54d42097c5b6e66273f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/auth/runtime.0d0404067bab8df1.js",
+        "path": "/auth/runtime.61dd3495c7d5b8a6.js",
         "type": "script",
-        "sha256": "881c054899454f5f1796f99284a20dec0bb3ea3d97988a027d5dfee5a12781fb",
-        "normalizedSha256": "881c054899454f5f1796f99284a20dec0bb3ea3d97988a027d5dfee5a12781fb",
-        "capturedAt": "2026-12-13"
+        "sha256": "4d99e5d17a902deaca8d41518cf3ce5e89d30fb240d22ca16f6edcefc35ac5c2",
+        "normalizedSha256": "4d99e5d17a902deaca8d41518cf3ce5e89d30fb240d22ca16f6edcefc35ac5c2",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/auth/styles.4c5870b75f54bbf8.css",
         "type": "stylesheet",
         "sha256": "7400daa3fa4985df3da2c8350ed1e38440e974914f607585e7a76c540da69d99",
         "normalizedSha256": "100efeb67a7ceccc98ec3b373b9dd333fdde12d7db28be5d66369fd8f5421187",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "usbank": {
     "domain": "usbank.com",
     "loginUrl": "https://onlinebanking.usbank.com/",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/auth/login/rwc/main-bundle.js",
         "type": "script",
         "sha256": "b0855b77b6388e60b9c7f2d47fb9eeebf4def948560c695fb553cabe8ce2ef2c",
         "normalizedSha256": "997f700c7266ffd61cb93c9149b336a409a7c12c8a16e1babb0ddb8479e73bb3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/digital/servicing/smart-assistant/rwc/main-bundle.js",
         "type": "script",
         "sha256": "9c9d99b242d34e417229219cd80b00d2745b4c1ce5a0f8f20bba690d5f02f0c3",
         "normalizedSha256": "f0571f603886e49e02ed81ac6059cc26e8dc98d6de4b3b219a31855e7c6d71a8",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/digital/servicing/sa-shortcuts/usb-ui-shortcuts.js",
         "type": "script",
         "sha256": "9e349c5e4f2ff0966c5f5c330fef3ea551cf84c0ad2c70485cba8f095b6e5157",
         "normalizedSha256": "65843b155727f41d577924995a63c9a725612aee4a4d398acaece1c3dee4743f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "schwab": {
     "domain": "schwab.com",
     "loginUrl": "https://client.schwab.com/Login/SignOn/CustomerCenterLogin.aspx",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/Areas/Access/Content/schwab-login-style-prod.js",
         "type": "script",
         "sha256": "24588d909003003b215cd4ffe1891d491d1a29aaecbb1ea83d83d42f75079bfd",
         "normalizedSha256": "24588d909003003b215cd4ffe1891d491d1a29aaecbb1ea83d83d42f75079bfd",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "venmo": {
     "domain": "venmo.com",
     "loginUrl": "https://venmo.com/account/sign-in/email/",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/_next/static/chunks/framework-32d4da23b866fa1b.js",
         "type": "script",
         "sha256": "cad9866d41bf1e9b84e5af0825299ad6aa56d895a10da529dfa9b63297c2a787",
         "normalizedSha256": "791e5c826750345ca610e123bc17c490fa9c8a60f7bb79851693d5c4768cbcc8",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/main-7300fad520a94b53.js",
         "type": "script",
         "sha256": "05625f2849543a79c9db68000137666a575ce6c27412b03e59ab4ee2d6b4561f",
         "normalizedSha256": "3f2b1252ab8e055d246a855256a5ee2618862bc76d63694f37b363882b268168",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/pages/404-06be5abe5a48ff68.js",
         "type": "script",
         "sha256": "aa5371d1100abb8861efdf08258cf9592b24296406a862ad015ee414c62b3b8e",
         "normalizedSha256": "aa5371d1100abb8861efdf08258cf9592b24296406a862ad015ee414c62b3b8e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/CDPi08nHkq4NAlusZg-dn/_buildManifest.js",
         "type": "script",
         "sha256": "5b87bfbca1d21f2b8fe8da10187b99213bfc8f5a107f60493b92830cd6185bb3",
         "normalizedSha256": "5b87bfbca1d21f2b8fe8da10187b99213bfc8f5a107f60493b92830cd6185bb3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/CDPi08nHkq4NAlusZg-dn/_ssgManifest.js",
         "type": "script",
         "sha256": "fabee2fdc7d307fe5d661066a17706e155b0eada45b819862ca03a470b99a9be",
         "normalizedSha256": "fabee2fdc7d307fe5d661066a17706e155b0eada45b819862ca03a470b99a9be",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/css/8a29a3c3fd08048e.css",
         "type": "stylesheet",
         "sha256": "b22e39e3a36683a1a66678f6668c341c478064b9109ff53689a8728bc80876ab",
         "normalizedSha256": "b22e39e3a36683a1a66678f6668c341c478064b9109ff53689a8728bc80876ab",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -229,287 +229,287 @@
   "okx": {
     "domain": "okx.com",
     "loginUrl": "https://www.okx.com/account/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/cdn/assets/okfe/libs/monitor/collect-rangers-v5.2.13.js",
         "type": "script",
         "sha256": "05901693bdc5eb57c1475858630cc4b9c17da731fbc8741c1aed232cc6320d3a",
         "normalizedSha256": "1650701d7ec59f6c14880db5835935416710364b5db35fd826e2b87bd6ed10b9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/i18n/web/okx/us/okx_web_navigation_header_footer/en_us.js",
         "type": "script",
-        "sha256": "79b132470e2300523f9fb261115614ed4b5d6aeee64481a0c9815490715b1388",
-        "normalizedSha256": "0df5956c12ec6f487d6ab588d618493a6ad9abd04ef0a596cbd6b7d1131ccf3f",
-        "capturedAt": "2026-12-13"
+        "sha256": "d01b6c92cd9a835368257e66e71119bda061475ce16b47537cb948dc8d23e50f",
+        "normalizedSha256": "c8fbe0f77bfff86e21a9fc7f0b590182df94df608ee3506c6d375083920c0133",
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/cdn/assets/okfe/customer-service/assets/chatbotLoader-DgqN1MAt.js",
+        "path": "/cdn/assets/okfe/customer-service/assets/chatbotLoader-Cu1tIktl.js",
         "type": "script",
-        "sha256": "85274e8028459d7e50a6716da12453eef2787820411ed637324bd289606be51a",
-        "normalizedSha256": "1fb18c6aa9721523c5c4b350f4f29fb22c9799e450099dbd14adf7d9fe396fbc",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/cdn/assets/okfe/libs/threatmetrix/newIndex.js",
-        "type": "script",
-        "sha256": "39b04cb10ad4d2dde583a0e8c8964d1e7c8f7be33783c5e237a1b98b19e51cc4",
-        "normalizedSha256": "f7528412d32c9d026e56556e433c74df5c216e761e660d75b1ee5af592d1cc98",
-        "capturedAt": "2026-12-13"
+        "sha256": "f25b678a892c34e6c6e313c82cf147ff96f920d544237137769e118b53f2a66d",
+        "normalizedSha256": "962dfc465914c245b44223cb0dcee04e5907848a97228a4ce1e6fbb3e8aca4cd",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/i18n/web/common/us/web_biz_general/en_us.js",
         "type": "script",
-        "sha256": "47f485ea49b1da92a05c28ea0f50df5f16e61c8f70d93322c2ea172dace93c15",
-        "normalizedSha256": "f5c273f1aceb17b1f86dca202cc4ef828990e21f031ff224cc288112dd12166b",
-        "capturedAt": "2026-12-13"
+        "sha256": "10111da19ab1590a5397d7984f18ad468356fbf86b003dc1884ae1c543f84588",
+        "normalizedSha256": "f757c38300feb0e2b51187f8e8d323c1edd249b54b18dce1baf551c981b27927",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/i18n/web/common/us/web_common/en_us.js",
         "type": "script",
-        "sha256": "cfaa6e9abda8d0eedb6d42117976d071db9681295d6057c537d3fe67e3d5d33b",
-        "normalizedSha256": "82052d1e9bf9f00d556df01c17db91ed8273d5feebba13dcf527572cf78157e0",
-        "capturedAt": "2026-12-13"
+        "sha256": "5971c2b868261d5fe67643c988b5d00b16b6d969e23b50476cc23fdd480ccd7e",
+        "normalizedSha256": "55ecacb53789297d410f7a5bd4ded1973d593589f8ce558e6e9b4b70ce183d58",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/i18n/web/okx/us/okx_web_support/en_us.js",
         "type": "script",
         "sha256": "4fd45c42102d190e69b8d02b0f1e0a6fff0ad33e839982702cf5af5ced92f365",
         "normalizedSha256": "c54e41ee4180bbbb6d83daecbcc5e0f745eb1145ebec1d7561a4fc5c65d23a5a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/assets/okfe/libs/onetrust/okx/v043/scripttemplates/202405.1.0/otBannerSdk.js",
         "type": "script",
         "sha256": "36ddd6f015585a7de6f0ab5e889dd0ed65794bddef6ccf6bcb9703483648002b",
         "normalizedSha256": "6e03cc1195ecd4160ebe795fd23a2a6165321316a4e8137eb04f1f4da035f302",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/cdn/assets/okfe/okx-nav/exchangeTheme/index.b7c18db7.js",
+        "path": "/cdn/assets/okfe/libs/threatmetrix/newIndex.js",
         "type": "script",
-        "sha256": "eea961b8cb4f0a2907c9c54f534c11148d66ccc029fc91d364edcf9ff8dd4bf5",
-        "normalizedSha256": "15f4ad77d6b99a3920094ae7126b16211c445400c80753408ae9a6434f5825f2",
-        "capturedAt": "2026-12-13"
+        "sha256": "39b04cb10ad4d2dde583a0e8c8964d1e7c8f7be33783c5e237a1b98b19e51cc4",
+        "normalizedSha256": "f7528412d32c9d026e56556e433c74df5c216e761e660d75b1ee5af592d1cc98",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/cdn/assets/okfe/okx-nav/exchangeTheme/index.cdeceb60.js",
+        "type": "script",
+        "sha256": "7d002b9ab7e016df4b5b584a7bd94a7260d147e526f98765d26431ce02192a70",
+        "normalizedSha256": "2aab343d9794e54c2816e4794d0bf60b48efdf6a37c2389e2b59f72e8c9eda77",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/assets/okfe/okfe-serverless-conf/0.0.28/okx-data.js",
         "type": "script",
         "sha256": "383d794c2ccf0fabe9fbaefcdda01a196b6ba68b370bcbbf5800ba255f5af292",
         "normalizedSha256": "383d794c2ccf0fabe9fbaefcdda01a196b6ba68b370bcbbf5800ba255f5af292",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/assets/okfe/libs/onetrust/okx/v043/consent/af2e088e-86c6-470a-85ee-6b821b741d4e/OtAutoBlock.js",
         "type": "script",
         "sha256": "49879d802ef2d742108fcebc351a96e7ba49a4ab993ea07227df8078ecaa636d",
         "normalizedSha256": "4f425624e0f9d4ca7c4bb0bdbedbd7ede9de9a0ee3d05e747c8c2faa4a9fb6c1",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/assets/okfe/okt/infra-sdk/apmfe/1.1.98/index.umd.js",
         "type": "script",
         "sha256": "2a3594b42aa2c20c2edb83c11a6db2e793fedcab55bdf04f6cf2423b7e968890",
         "normalizedSha256": "e99582f5932f1aade91f4b0bd52d108bba8addfdb6fa6f58281e0f629039d615",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/cdn/assets/okfe/util/ont/5.8.78/ont.js",
+        "path": "/cdn/assets/okfe/util/ont/5.8.82/ont.js",
         "type": "script",
-        "sha256": "2ff0ec4b1769b52f647672eeb6fc506abde0bdb8e506568990a23cf8531953ab",
-        "normalizedSha256": "482731a1f8677acf0e6b2c62614313c2132c1554fcf005fa2939df88063abf65",
-        "capturedAt": "2026-12-13"
+        "sha256": "b13e27d83504d6fe31ae6accf5b174f20772105966681e06e0d82a94b53d33e7",
+        "normalizedSha256": "fd515b41bd894dbfbf1457806bd8619ec27f1d0c0c2e432c30eb5af5462b4b3d",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/assets/okfe/util/monitor/2.6.168/index.js",
         "type": "script",
         "sha256": "8aca95797e4b4eaacfdda4a780e4cea64b0cbd5d3da081f787e7c06e5fa3ab5a",
         "normalizedSha256": "2403852abc0971adaa0ce351a7d4dfe845a515ae8b34ab8f0b4c19e8f934b4c0",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/cdn/assets/okfe/okx-nav/vendor-stable/index.f41f0b40.js",
+        "path": "/cdn/assets/okfe/okx-nav/vendor-stable/index.36f43083.js",
         "type": "script",
-        "sha256": "d428819d64db5bfa8edb44c1ff332991aa60144f1509f7e679ed3542844f9e0c",
+        "sha256": "1501575704e217e4ea8ddfae9e2ce14473c7b74a8d294a8acf055ffba3b4675b",
         "normalizedSha256": "c938efbdffae242136b05f9aab2962d941f2294c52c33449ad023165c35916c8",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/assets/okfe/okx-nav/okxGlobal/index.bfbce145.js",
         "type": "script",
         "sha256": "d010e2e07417b0098b22b6cb8d6eb44b02068100f4686ab25cacd33cbb641356",
         "normalizedSha256": "967e95b85396d3cc353625c3737639b2d0edf81f50d8894365f00f3a948ffb02",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/cdn/assets/okfe/kyc/1.0.1504/remoteEntryKycSDKDialog.js",
+        "path": "/cdn/assets/okfe/kyc/1.5.0/remoteEntryKycSDKDialog.js",
         "type": "script",
-        "sha256": "9369faa638112ce54de45e965ee80b81fb51857695dff8a9a6ee485f9223ad68",
-        "normalizedSha256": "57407487fb8c74506d9ce4b7ba33908ec67e96cdf9144be827e74a2a57f294d0",
-        "capturedAt": "2026-12-13"
+        "sha256": "32ef0f7da4919f339b1e7b9c3a624e53157b48149b02e8d721400cc88467d8b8",
+        "normalizedSha256": "33973b644c8cf8ba99e1cad5713b3eda3fb04e27cab6f7bf318786b2b0cf45a6",
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/cdn/assets/okfe/okx-nav/global/index.fa4c0c6c.js",
+        "path": "/cdn/assets/okfe/okx-nav/global/index.ffe36415.js",
         "type": "script",
-        "sha256": "b56b963619c2e05d9be1258fc5089224e0f5f0f33619dff9fea798a6c5eb27c0",
-        "normalizedSha256": "934bec91e36110311d8f903a3e2d32a32fa172dc55a79c7c83deb7550402dd48",
-        "capturedAt": "2026-12-13"
+        "sha256": "bd4210167dc94f1e228082d6a58f1482e70f1d6fa043ea0ca523d165e8f93bf2",
+        "normalizedSha256": "564113341afbe10a9556a31eb19fe8a5429549bd512d2800e3b97d7e996843c4",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn/assets/okfe/libs/mobx/mobx-6.6.1.min.js",
         "type": "script",
         "sha256": "b216e7c468607932d0c5383acc2900918d45957b13b4ab0ff73c15f3692b9145",
         "normalizedSha256": "5b2db30639d7d17e8fb5a7a3921127ffe34841032e77c1270e5510702ee693ea",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "kraken": {
     "domain": "kraken.com",
     "loginUrl": "https://www.kraken.com/sign-in",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/accounts/_next/static/chunks/041j2wli7_7q_.js",
         "type": "script",
         "sha256": "5cca496d827c991abf0627496507d5f9690b232661f906764384afaf04fabffa",
         "normalizedSha256": "09046c8f947485611319a5880e15eb7aede40c0c164d547ee146f272fb641b8a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/accounts/_next/static/chunks/0y6n8-8etc2jv.js",
+        "path": "/accounts/_next/static/chunks/0kuefyxsoqbub.js",
         "type": "script",
-        "sha256": "a00a785b4de6292e03e9aa950b73ef25dd83a5f568b3e34e39355e47030ff15d",
-        "normalizedSha256": "5e4b63d7fe7b207d36ec2028dd2b880717444b6c875867faebed70fe4b3cf800",
-        "capturedAt": "2026-12-13"
+        "sha256": "4cbebef3af1c1ad9beed32deee30561ed212ab3c38f4feb30c55c8d2aee3b454",
+        "normalizedSha256": "1560b504b00fefbbd7ab835b50278c53fc9c99e6a32656345a3b65db8da2f966",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/accounts/_next/static/chunks/0x_y5lza5hv5h.js",
+        "type": "script",
+        "sha256": "fa2a1fe150e10c210cd00366aa2a0bdb06877ad2946c0e96a47efc11ebbe005c",
+        "normalizedSha256": "1ea0cf8920b26f82343c3e8661d7749dc2811de11c92ae422a05679448c08ed5",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/accounts/_next/static/chunks/1v475g-tph7dq.js",
         "type": "script",
         "sha256": "0fa6ec04bf2d3c5f28d2c22832a35fa8953def4dcf212005718cd6c1867bdf43",
         "normalizedSha256": "9be728bb96101b72f77a6bd04946c0b02e337ce9b386236f030e8d1f7f5a8429",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/accounts/_next/static/chunks/42adbh0f95eor.js",
+        "path": "/accounts/_next/static/chunks/3ae3l83d0e_5t.js",
         "type": "script",
-        "sha256": "f1ed49825d5598bfeb958ce65eeb79289d87362f6529ff8ce0053bc03f3a3240",
-        "normalizedSha256": "e5b93e42998846c893b6ce74fd67fb58fbc60a5c415fb353679645f0a41a48e9",
-        "capturedAt": "2026-12-13"
+        "sha256": "6fda9223c19957d414514e3873f5f70b86498931dacaa8ff587c29d871b59988",
+        "normalizedSha256": "2525c150fc27607d61efa453e5395525fcac34d64f6eefe4a6cadd6feebc4df0",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/accounts/_next/static/chunks/210paboyfnej1.js",
+        "type": "script",
+        "sha256": "cd7474c54021c75676679fdc9cc6da87e0bb7ce407be67b6c75ec62c6dda598c",
+        "normalizedSha256": "dd40811374dbd295a5e13721d739bd70293024d81132ae9f422db83048b5d494",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/accounts/_next/static/chunks/0-f5kg2vpy_53.js",
+        "type": "script",
+        "sha256": "ac3f6829e222526ef61741bc7c08e28df99259830a36507ce2297485ec09dbb5",
+        "normalizedSha256": "5e87de03a48a459842713dda646f4feca6af99bc82a52f63928ae064390d06d5",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/accounts/_next/static/chunks/43ducd4_8ywff.js",
+        "type": "script",
+        "sha256": "424209055dcaf708486a2ade3e9420725fa99f50bc35e9d7f356a136cac020d8",
+        "normalizedSha256": "fb33f5930fe348a525f3e8a9baf595f5e8e3b5a5bdb493a9c19f3e6e08e07920",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/accounts/_next/static/chunks/3ne9p09ebo-e4.js",
+        "type": "script",
+        "sha256": "833763897cae5eac7e9d1ccb652066d18d951daf90bc0a5b79487a627764cff1",
+        "normalizedSha256": "8380b0df8a8f43eaa011487cad6dd3f6dc3f866f5ddd28664337e04cb29738fd",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/accounts/_next/static/chunks/2k0puo2bpgo8c.js",
+        "type": "script",
+        "sha256": "3978dee952ba4a8850969cf95402353c48e26244e0def32e6bf8790124ac147f",
+        "normalizedSha256": "9b3beab8676f4947069a5fefcaa64c582a5cf3882e4aefce8abea4c2c3659b39",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/accounts/_next/static/chunks/2ou7j3a-3n6vr.js",
+        "type": "script",
+        "sha256": "a06aa84193a657965bb10b59247eb1553e28fdfb737787eb3bc4172c04c45814",
+        "normalizedSha256": "d8323e78c27689af5a3e65b02bd2092c011ceed497a81c9aa2db31b57e45c3ad",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/accounts/_next/static/chunks/1r4y5xm_ewakf.js",
+        "type": "script",
+        "sha256": "c06b0c55d6be75abccf6b13272e9d5ecf5c2900c227b9e4d4f7f59782deb3837",
+        "normalizedSha256": "55393dd0389a8be2dffc3d4a3b04a99f13086443dbfa0fcecf17d31a74cc1358",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/accounts/_next/static/chunks/0vpzjb5qmg8_a.js",
+        "type": "script",
+        "sha256": "5fc120003118196a4062a5bf694184c96fcd31e9a434cca99160684e12ff0493",
+        "normalizedSha256": "0d4eeedccbb4a5ca735bd31cb78484f94a4de63d7f27be0cfa651250ec408c21",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/accounts/_next/static/chunks/1h-2dluk7v9hd.js",
         "type": "script",
         "sha256": "220fae20bfead88c663945c430182bdcda51f362065bb0f7b292a939ecd58d49",
         "normalizedSha256": "bb8c4c40a9fe4e53c94184607f5cbbf7fcbbb7dea4e0e5dbfac1544863b6e157",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/accounts/_next/static/chunks/00q7lxa20kb9-.js",
+        "path": "/accounts/_next/static/chunks/02r1fh3xcx0yn.js",
         "type": "script",
-        "sha256": "a968da00eef195134138acc09a988968ac9f5728f298c89bcee3089941c7b02e",
-        "normalizedSha256": "e3595c0fc8097fb38401dd9033f6d423eb749843a86373aece898a3f10b337bb",
-        "capturedAt": "2026-12-13"
+        "sha256": "9329027410f73b94fb689cf7b2c17dce6e1daa1a802a640aff12fa6cb8023bb6",
+        "normalizedSha256": "cbf693f041c14e833cb20b34600e624f587766572fb095b6cc25fdfc0a441f48",
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/accounts/_next/static/chunks/15c4zge35fl_s.js",
+        "path": "/accounts/_next/static/chunks/1furuuy3jkpov.js",
         "type": "script",
-        "sha256": "1b191dc5b97da72bb17c9cfce31ce1aae1ab8ba8216adbe08c4dcba3c5b0c7ec",
-        "normalizedSha256": "4cb62a74c372491f7562dccb11b7f0e808576fbb6b352ff08b471fd8469df327",
-        "capturedAt": "2026-12-13"
+        "sha256": "426c0c03d81978059309c01abc3f6793aeda47564e090dac88ef1423c6bb85dc",
+        "normalizedSha256": "e99bfc8f1191ab5d3699db36c3342eafa956b2bfa776fabd462f7c17c2b019be",
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/accounts/_next/static/chunks/3x5q7krzl-mfd.js",
+        "path": "/accounts/_next/static/chunks/0enb47fpe-588.js",
         "type": "script",
-        "sha256": "c05c162ced12959c1ac4412f8e032e2b7cba235b3f295a727f54ab4301a9c516",
-        "normalizedSha256": "c90d80e9b99c5c5eece707975a193bdeceffc170d7962dac2fab256dc0ded34a",
-        "capturedAt": "2026-12-13"
+        "sha256": "a5e39c8af67fe1edd219cfade82494fbaeb135beea72984ff7737a85276ebc06",
+        "normalizedSha256": "6fc613defb50e15baceb88ea7c98d58347054dc294b4771e0ae14386577130a0",
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/accounts/_next/static/chunks/3_5-5acan82m8.js",
+        "path": "/accounts/_next/static/chunks/1vhyo3xn8p9bw.js",
         "type": "script",
-        "sha256": "872f419f7d24f2ec41ae89b6a99f768f6260e764708557f6000a72c46afd91c4",
-        "normalizedSha256": "4024b72a7ec6477980ac3a2d99573ff5ff88ebfdcce369f5192cfdaad7ab8b12",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/accounts/_next/static/chunks/1trfoegilrm1m.js",
-        "type": "script",
-        "sha256": "a95a97abec3debc372badba0e8cb8f42cc08f948fe4bb5b3e3ac537451e693cb",
-        "normalizedSha256": "3657152a29ffddcd183853f719ff87afadfde55753a2a1e7f2dda73d32e3461b",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/accounts/_next/static/chunks/069-208yju-6p.js",
-        "type": "script",
-        "sha256": "f1cc4c5e4be40a1c73413ed94674c57573bd186523014c0297fa04bea7e40078",
-        "normalizedSha256": "65de96c41ca3ae7ab3796d8cc928bf0acecaf0f099925f8b25c40e7a632cf6e1",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/accounts/_next/static/chunks/0-z8n_f8j9pxo.js",
-        "type": "script",
-        "sha256": "728df4988d9764495a09aa4ed330a3e2d9986aa56e128a4ff6b50b22d981511f",
-        "normalizedSha256": "b7a8b6a12b0af419d8091cb0d120f82b5ee1f53ec32e84dbbf9abb458bbd63df",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/accounts/_next/static/chunks/431zr53z6j31b.js",
-        "type": "script",
-        "sha256": "d19458cd1995e83a3580421d0f576f5bc8b73b3906a81a5dc1eb4b5d10efa189",
-        "normalizedSha256": "aae7e1babf10ea547dfe8f5675df4df530b3b3ccfce444888c6a41dede7ad394",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/accounts/_next/static/chunks/3fo9qj3_dg_xg.js",
-        "type": "script",
-        "sha256": "7da2689085a75712ab3ffc57cdb8deff1939f9bad136f0dd77744b94a0f6de0a",
-        "normalizedSha256": "c465a09b400a7160ddc1203e7075c77e3a7cc531a1e24ad04b9731661055f1ad",
-        "capturedAt": "2026-12-13"
+        "sha256": "d9bfd357fea964d99a3f5e355d7949256c38406f2bc98d5b14610d1007ad2db5",
+        "normalizedSha256": "1713c5ebd121914c1875c69f711595c211b2a254797c3687fb533b1fff99b608",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/accounts/_next/static/chunks/10v1b_lvv1t06.js",
         "type": "script",
         "sha256": "c93b9d9bf0dd6e49245bc88b41e8b523b44f12db624f9b52fd0ffd2172a9e358",
         "normalizedSha256": "bb68ce16472dc901ae55536d1451092511b5cee77cd8235f63905b9a655fd405",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/accounts/_next/static/chunks/3_f3y4phekx6a.js",
+        "path": "/accounts/_next/static/chunks/2-a82rkh69qv8.js",
         "type": "script",
-        "sha256": "5a11f8e11a5547096a450ada1c732cdbb7e268734197c88f1dafa53c8edfb274",
-        "normalizedSha256": "03dc93821a4291fe8469574e7f296b551f5840cdca6b0f69f77770b736d8c81d",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/accounts/_next/static/chunks/31ww1ko-dhidj.js",
-        "type": "script",
-        "sha256": "a085cef1bb2d2a0e6b586d3bdda27d6063d9d0c62e9238457c6234b4ba95090f",
-        "normalizedSha256": "7c0f87866e3394896e8b747c7dbf89d53e079c5bfd9f3d4bffa131ce1edbd6bf",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/accounts/_next/static/chunks/turbopack-095-073keg-0-.js",
-        "type": "script",
-        "sha256": "db64ee0e42820644656b6a1a923b0c6eba19eccc5c23ae9a05e6b20652922cca",
-        "normalizedSha256": "f6bbb49c3d73c0493af3589fae9ddd36cb61fabed40664dadc1b0974afef9757",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/accounts/_next/static/chunks/2mw3aqjsx4js_.js",
-        "type": "script",
-        "sha256": "5e6ef931cfaf48e41dc355899094afaccd9fd58716a4645681fff1ce7068ebce",
-        "normalizedSha256": "5fb4b7a35e21d6c45f02996559d2295a9ac21ffb1220dad30acf1531035804a3",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/accounts/_next/static/chunks/1pqfobf6euigu.js",
-        "type": "script",
-        "sha256": "96ce32c30d15a7ef04f49b5a02f6963f5edaa0b9b2582b1c678b69507515651b",
-        "normalizedSha256": "3bdfefddea71ee622ac746e929ce4af452f16f0bbee0d67bd7c09dc28bce1ac1",
-        "capturedAt": "2026-12-13"
+        "sha256": "82a3a0c640e1ea3ffafc698a9585f7e010bce324e5993411bae484459d2af631",
+        "normalizedSha256": "d890e7d2613a9feea186cf19e3442d4c7cee1bf3b498ae80a5bde3717bec2297",
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -600,98 +600,98 @@
   "ping": {
     "domain": "pingidentity.com",
     "loginUrl": "https://admin.pingone.com/web-portal/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/web-portal/wicket/resource/org.apache.wicket.markup.html.WicketEventReference/wicket-event-ver-DF3B8CC0510EDA687422979E5B93FDE7.js",
         "type": "script",
         "sha256": "524725d75b27e9cf5af3a66e4a77d6c8299dff58c7da0d4377617d68d8f1194c",
         "normalizedSha256": "f02e226330d667125203bba2a919f590753360b0e192aad3b554c6b7033abde9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/web-portal/wicket/resource/org.apache.wicket.ajax.WicketAjaxReference/wicket-ajax-ver-EE9CA4F0AAB28E94F63408F7494C6EEC.js",
         "type": "script",
         "sha256": "20d3ec613c0440db960a181912bbda65ac17930afe2cf7769f1e5c505aca2ff5",
         "normalizedSha256": "fa4025277ae768103b96e49be47c2782ff106e32256f19fd7799cde1534f69de",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/web-portal/assets/theme/css/responsive-styles.css",
         "type": "stylesheet",
         "sha256": "01a823f99439642c52c8852f19ecae564faca524230d969d49dd7668a9ac2a81",
         "normalizedSha256": "41e13de16101a8c3b653c16dae9fe42ff81efea30a43fbf923d09123a24f9097",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "duo": {
     "domain": "duosecurity.com",
     "loginUrl": "https://admin.duosecurity.com/",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/static/js/lib/unsupported-browser.js",
         "type": "script",
         "sha256": "19bf309ef4c302dbfb55015646550941ecb3a69519e425e35bc8c648f1bf4221",
         "normalizedSha256": "1e0b526b4e4d538f04963a21933e58ea030cf8357e4de9d777a52aa25c8ae96f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/static/vite/document-ready.js",
         "type": "script",
         "sha256": "36ced79aa81985500cedff686bafaaf789f1d9d811312a2eca00aeafba793843",
         "normalizedSha256": "cf6329f4931171da65b0f0b69244ccc9109a20f22d45da9825ba3a2e3d1d33ac",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/static/vite/adminshell.js",
         "type": "script",
-        "sha256": "5fbdf2a53ebc7953a70e6ee041a0ca0205075f971e09f43d4c1cebe8d75b2e8f",
-        "normalizedSha256": "86e6f7a6b2256aac24ce383ebc58c673ad8c021bc0037bfca79bad8778aba47f",
-        "capturedAt": "2026-12-13"
+        "sha256": "1b795d89aedde49f708b2a8e40d9614d6dd336ec1d36dc3f5a1df5c9a9205cde",
+        "normalizedSha256": "fd04ae402c41f4845f7f4b25d5b07855ff27bc76c4ccd527bfcdfcd4d4f71a0c",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/static/vite/adminshell.css",
         "type": "stylesheet",
         "sha256": "a0a97830f54522ecb22b5f065871944f81e557e9d263f03c7bf4072310c5dd61",
         "normalizedSha256": "5dc771f54c710cf5798f566af1ad2d852bfcd6b17eff78d000491af6116514c0",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "zoom": {
     "domain": "zoom.us",
     "loginUrl": "https://zoom.us/signin",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/assets/zm_bundle.js",
         "type": "script",
         "sha256": "e0fc5d21a63a87e6e8d68917dbad7122c1739293d33e374b79fe19f2c12278f0",
         "normalizedSha256": "9a61a39de800054a8aa6e3abc182a24f2ef68a4eece225c96a178f8aabf16cc1",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/assets/zm_bundle.js",
         "type": "script",
-        "sha256": "5681bb40728f92c3b77b1b5722085dbd2ea8fea2f67abb769eefad148cad9df9",
-        "normalizedSha256": "5681bb40728f92c3b77b1b5722085dbd2ea8fea2f67abb769eefad148cad9df9",
-        "capturedAt": "2026-12-13"
+        "sha256": "a15ceff0317e258fc376c462b1addbf3731a8b67f97c940f96110e1d790e4fe7",
+        "normalizedSha256": "a15ceff0317e258fc376c462b1addbf3731a8b67f97c940f96110e1d790e4fe7",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/csrf_js",
         "type": "script",
         "sha256": "4fb880c41d93072b86f808763839fcf4ab45e612c82cd0b55ccccf826d500359",
         "normalizedSha256": "159d7abf7a5a1b3e4fccdd1a0dd67f224ce72a676783d13b9e2b4d8e757dbf0c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cdn-cgi/challenge-platform/scripts/jsd/api.js",
         "type": "script",
         "sha256": "c4595cc0c268b81340de324e2a32a350b500c313915c3f706f67dec67b0725e9",
         "normalizedSha256": "76d9ec565d3906f459cc019631fa283d9642699081f5208fcfd4e11442b01a66",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -754,28 +754,28 @@
   "walmart": {
     "domain": "walmart.com",
     "loginUrl": "https://www.walmart.com/account/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/si/snr.js",
         "type": "script",
         "sha256": "b0dec32b1203e09854b9824eec9a453f2f937ff1b441759ac8e1d0124e0324da",
         "normalizedSha256": "b0dec32b1203e09854b9824eec9a453f2f937ff1b441759ac8e1d0124e0324da",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "fedex": {
     "domain": "fedex.com",
     "loginUrl": "https://www.fedex.com/secure-login/",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/waf/failover-objects/fedexascend.css",
         "type": "stylesheet",
         "sha256": "23d7dc331c68a5db3570df1585706e68d35a649498a4c71419efde1cf78eda6a",
         "normalizedSha256": "8b23e0d6930c6787678b1cb81e2844999240757a08a655409ef6bd838cba5ebc",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -824,112 +824,105 @@
   "adobe": {
     "domain": "adobe.com",
     "loginUrl": "https://auth.services.adobe.com/en_US/index.html",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/assets/adobe-ims-aep-launch-code/launch-f0788dd6.min.js",
         "type": "script",
         "sha256": "f0788dd6046efd2bafd815d3a3d810060c2b8a4998922a4d48f62a319d6b663a",
         "normalizedSha256": "a92ab05e87bcf111c0187fed1999ad90fb64c7374a9db78e4b24682427ee411a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/assets/index-RpBDIWLP.js",
+        "path": "/assets/index-C1i6iCrx.js",
         "type": "script",
-        "sha256": "e366a54f5ffc76c535faf3b548b99a5bdb36c2a4c06be921ef734e4a597c85c7",
-        "normalizedSha256": "bc9f74fb876a0df018c0cc7021d53e1102019fe3ed9dd1cc1f1e1fa737737cfb",
-        "capturedAt": "2026-12-13"
+        "sha256": "06863b4ec7091a111516439ccea7482f34cddc4627922ba6111c46ea13611f43",
+        "normalizedSha256": "890d15f48d6a5d8d7351617a0dc49ad9225a8600d67693180acf33bc09ae1c93",
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "gemini": {
     "domain": "gemini.com",
     "loginUrl": "https://www.gemini.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/_next/static/chunks/4bd1b696-f2a5235c67c67b30.js",
         "type": "script",
         "sha256": "d66e944d549f3b0898c39ae2df26dd493ddb5e00021b6ca7b1fea7880e451a62",
         "normalizedSha256": "8ed7d4b4d878bd5bdd096c24ec3bca2247226c2ce182e2bba5c683e12ab750f6",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/_next/static/chunks/1255-8045295edf56b1c3.js",
+        "path": "/_next/static/chunks/1255-87ac1716c47f592c.js",
         "type": "script",
-        "sha256": "cf99f4e4796415c22358493726a4e30dd51e2a150ef54901264f3ea0210012a6",
+        "sha256": "11179b053f43ddddc389c0a6f539f838da2523ccc04105004deae22ccfcbe871",
         "normalizedSha256": "38d6aeba628f1ca146a9c765163c5d29644a23c5d987a38ccf3dd6dcc5b50a61",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/main-app-e656f2d7540fff9f.js",
         "type": "script",
         "sha256": "6567e530bb81d067dc864c027fe489cbe4c37d44f2262b5820bff6929d009570",
         "normalizedSha256": "a4a4c4002b8ac2dd185241fb6b9d00d4b22da089c29a6c17981d640adcfa7040",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/_next/static/chunks/app/global-error-0fb4372250b48ae8.js",
-        "type": "script",
-        "sha256": "9f4528a9878fd54659b0d69417f8d933ca51bcf5057c85dbbd7fb9e01cb469ed",
-        "normalizedSha256": "0dfb3005254174f68957363001fb3c263fe4409185bf6150a6950e11e0a2e11f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/.netlify/scripts/rum",
         "type": "script",
         "sha256": "257ef1b7dd06f88a465e5badb58c57b62cf678d7618ecc2929aa3b428e848122",
         "normalizedSha256": "ed93384d47e0ea08d8dc746a95a1d9291410ac10012b27982a241adf5a54fcf5",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/_next/static/css/d248cf368c58ffb6.css",
+        "path": "/_next/static/css/707faeffb21ea3d3.css",
         "type": "stylesheet",
-        "sha256": "217c9fac60e97b5e75adb89bbcabeb338b82e46d8eaca7665587623644a8ebb3",
-        "normalizedSha256": "bbf9a6015550c40cbf5df72854d50acc982be479219c9457c8a034d4b559418d",
-        "capturedAt": "2026-12-13"
+        "sha256": "345da2df03edf5247fff0e6a3052b06c0c326aa33c0355ca6144d4ac78d849a8",
+        "normalizedSha256": "9a5d3f225b794e38698d5efd499ee2d86658d827a6e8742a3886b880314d3453",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/css/c7adaa910d4920c6.css",
         "type": "stylesheet",
         "sha256": "8b0cf3210c26e33d17979d2106bece57e89f84db21f055e5e9a634c27b264a56",
         "normalizedSha256": "5691ff9ba1bd3a9353e5730ef338acfb014db982a3282a700d12991b3f4cc79b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/css/1305a53b3a1861f1.css",
         "type": "stylesheet",
         "sha256": "96e0b12e32a065b6d2b8ca2652487f5c12b3180f7e3d1fecd091ceb6787c517f",
         "normalizedSha256": "622a4be77ecec3c5f6d1f194fe14d159580e63e49b75f4670cba3d36557aa22a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/css/7fca60f2e45448d3.css",
         "type": "stylesheet",
         "sha256": "e5dc0c3060143d14b17fb15ab8372b7adb926ff921e68a5c31cf1f08afb65578",
         "normalizedSha256": "7d26c2df149d8cb322c6fe26ef55a918ab273d27ebcd6b6d6063f36b5b3181af",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/css/267f3d58b4d889fb.css",
         "type": "stylesheet",
         "sha256": "870b08d0e9ec203e8e0bfa1af5dd1b3761a86e4147f7d38b57718022b25f4b12",
         "normalizedSha256": "e738df929cbb34d00c5f089f33932843ce6600d6fa50a67cefe2bfb7b26ba4dd",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/css/440759a4c7d7af26.css",
         "type": "stylesheet",
         "sha256": "a8664a027360c720efb0b71522d5da261986fb687dece9a8d7dc40c0f6595374",
         "normalizedSha256": "1260223a55222429c46ec107a7744a40b43689eed7da638fb33090b7d143403f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/css/2db0c997e0d7505a.css",
         "type": "stylesheet",
         "sha256": "b3e38d3b37de168160086dd4a5db8be3f5861a7848668516ff3c6663d74e4fb0",
         "normalizedSha256": "c1e7d03982004cd5425b23756c9018e922d791f90a981777d1a73f4b38d6340f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -964,105 +957,105 @@
   "coinsquare": {
     "domain": "coinsquare.com",
     "loginUrl": "https://www.coinsquare.com/login",
-    "capturedAt": "2026-12-06",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
-        "path": "/nvhc9u4gxsagNjVmMGI3YTUyMWE5YTRiNzNlMTQyZjE4/P9fqtkZ507Q9UkQ9tJt8-IwG-zD1EFu41OorpuTnZ5ReRr2qEAKi",
+        "path": "/nvhc9u4gxsagNjVmMGI3YTUyMWE5YTRiNzNlMTQyZjE4/P9fqtkZ507Q9UkQ9tJt8-IwG-zD1EFu41OorpuTnZ5ReErwCog",
         "type": "script",
-        "sha256": "0276175994f5980d0680ad39b2a9b4e0aef1c7fbf19acb52433bebb0ce9fa538",
-        "normalizedSha256": "a109fab42750efae14221b176c5866357c01f0608efbc54362c91a7f61be2842",
-        "capturedAt": "2026-12-06"
+        "sha256": "f07b3c936ff878be875aa3c06bfba0d2a733f1c60cc7e8614bd5744e7c8df4f7",
+        "normalizedSha256": "a1ee3f5f7f7ed525162e771a48e6d02da90476a7f4451f80b222f60b6c485d08",
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "adidas": {
     "domain": "adidas.com",
     "loginUrl": "https://www.adidas.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/WAFfailoverassets/style.css",
         "type": "stylesheet",
         "sha256": "852f175f739c5609d29a4c6a72ad966ce332d58d8943eb7889aa15cdb8fd4ada",
         "normalizedSha256": "97dbb42780abf12e5721a2db0eccfc4d6854c5229f923f48171bd6811412ee10",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "uber": {
     "domain": "uber.com",
     "loginUrl": "https://www.uber.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
-        "path": "/_static/client-runtime-87986dff74f67661.js",
+        "path": "/_static/client-runtime-315406546d96fab6.js",
         "type": "script",
-        "sha256": "1ccc1360bcc8443f2e975abf5599a93623437ddfe7e138e3804cd6c61e5610c3",
-        "normalizedSha256": "51ba09a662c403816624091e5c60fb8a1a87d4b2edc2afe8ac74a680e66cd2ca",
-        "capturedAt": "2026-12-13"
+        "sha256": "0c29624978f112c3bd7b4f03477d67eac31394938e7d9272a54367f07c4e3dd5",
+        "normalizedSha256": "2fb36e15428a464df06c2728549394aa565a8731288742b8b7e4cfcd8f4d1dc4",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_static/client-legacy-main-styles-5fe5e9557028fa4b.css",
         "type": "script",
         "sha256": "77428cd1689df09abdea6cf1f1a79d2f2f0d7da4eb169e88758a57b666ddcc61",
         "normalizedSha256": "4c6aac1dfd1abc3b9fb3144f180c19706951f0ab21192a254c8e825dad615743",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/_static/client-legacy-runtime-e5eb97d71c8c2d4e.js",
+        "path": "/_static/client-legacy-runtime-e233091333bba583.js",
         "type": "script",
-        "sha256": "136bce23d5eff2eb6a41a972358a849c775d35dcc52fd97a6528de9c943020e5",
-        "normalizedSha256": "dd06174bea9504d5ce066aea15f42f3e3abc0fb5a32795b27fd57dfb600dd40f",
-        "capturedAt": "2026-12-13"
+        "sha256": "f0e0de71ac331f20dd1e2315e34e2fc9fe338ca9caa469122d29c49a8fc4b7b6",
+        "normalizedSha256": "e5aef9a50743c3c9fc2287cd48cbd19c244fdbc95bd7b2444cd85f189d953a85",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_static/client-main-styles-5fe5e9557028fa4b.css",
         "type": "stylesheet",
         "sha256": "77428cd1689df09abdea6cf1f1a79d2f2f0d7da4eb169e88758a57b666ddcc61",
         "normalizedSha256": "4c6aac1dfd1abc3b9fb3144f180c19706951f0ab21192a254c8e825dad615743",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "expedia": {
     "domain": "expedia.com",
     "loginUrl": "https://www.expedia.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/dd/tags.js",
         "type": "script",
-        "sha256": "b5d166b4079c26134039f14f0a3d0fdbf032fb7d2118856efeac0b0a8294a9bf",
-        "normalizedSha256": "4bb16723294bf29d2b63bb1f6215f79fe7bc523c39da4b7b0731b6e6fbe91e8f",
-        "capturedAt": "2026-12-13"
+        "sha256": "06e49c0db0f64c731aca0a7538e18cc4bfbfe76336aa75354c30bf617a9c128d",
+        "normalizedSha256": "eec8d79221bae96e86dd6423b4999c8b5070b73b40ba3c73ccc6efc33d081a4b",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/botOrNot/fcaptcha/fcaptcha.js",
         "type": "script",
         "sha256": "9c51db6741b22a68c4d704967243d9a09eb9d81aee43703391a8db926d067e6a",
         "normalizedSha256": "ddd146db29099e6b8bbd0e350e759f331a6e997e6cf02e631cf795d5c59474ec",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cgp/simple/challenge.dynamic.styles",
         "type": "stylesheet",
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "normalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cgp/simple/challenge.initial.styles",
         "type": "stylesheet",
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "normalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cgp/simple/challenge.hydrated.styles",
         "type": "stylesheet",
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "normalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -1083,504 +1076,504 @@
   "ikea": {
     "domain": "ikea.com",
     "loginUrl": "https://www.ikea.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/global/en/esi/common-404/initOnetrust-3c4fbfff.js",
         "type": "script",
         "sha256": "e71bb13e545c28210c120b0fc1b424d5ed35a8ca9f5f9b5751d660c7533c2b55",
         "normalizedSha256": "f24ca2d1d7156eb7c2791ace46e25a239348a562848045c088d66ae94f84a3d3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/common-404/initSentry-eb2c0fb5.js",
         "type": "script",
         "sha256": "fc5b9abeedb96d4e59b9a6259d5bb15f8ebdfa555ef768628092182e88aa2f77",
         "normalizedSha256": "ebbae3a1d20392361103a5069d31b5199ec0413d222185e4c7b3992f4fbccee3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/shared-data/regions.js",
         "type": "script",
-        "sha256": "81a539a548e91437dda7dc75f0faef4aa9a38368eb6574bfe14f566930130962",
+        "sha256": "1b84648dd60f3056deea8bb8d509fe0b5d10c51c7ef9f8de3261e742c8a1539b",
         "normalizedSha256": "8eece68d7744981b4e9056bceaf6ad0774db41f49ed932b2e00b26354f6133d6",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/common-404/_astro/extractFromInline.666f6151.js",
         "type": "script",
         "sha256": "666f6151e63dd1ebe58ed512d209596bcb27d7a353bed2e14f6e87975fccfdcb",
         "normalizedSha256": "f769c0e6f6e18b2d97667f3cb817a8b978e5c3c4842fa98c4dd9ba3a93887bb3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/common-404/_astro/FragmentCommon.astro_astro_type_script_index_0_lang.Cg2SpUoe.js",
         "type": "script",
         "sha256": "3bf7e905933c6170dbb95023b2bb2d525980901be284efd43bd4b723d5df7747",
         "normalizedSha256": "b37e7b728f0a1ef9d2385e78ee7d2f151d1ef1885b2eee1307cf6fa132cacc5e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/header/_astro/extractFromInline.8bfef1e5.js",
         "type": "script",
         "sha256": "8bfef1e544628e6f919ecb007dd460a19587172d21f36a62765ded93b09141b3",
         "normalizedSha256": "8bfef1e544628e6f919ecb007dd460a19587172d21f36a62765ded93b09141b3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/footer/_astro/extractFromInline.cd1e86a0.js",
         "type": "script",
         "sha256": "cd1e86a0a25c04a33d4e193dc8243faecf50ded356eb47c3562a02e88b42d247",
         "normalizedSha256": "cd1e86a0a25c04a33d4e193dc8243faecf50ded356eb47c3562a02e88b42d247",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/404/_astro/extractFromInline.8bfef1e5.js",
         "type": "script",
         "sha256": "8bfef1e544628e6f919ecb007dd460a19587172d21f36a62765ded93b09141b3",
         "normalizedSha256": "8bfef1e544628e6f919ecb007dd460a19587172d21f36a62765ded93b09141b3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/common-404/_astro/ikea-font-styles.d5068e7c.css",
         "type": "stylesheet",
         "sha256": "d5068e7cf9381eb28888e7e8766608af2b24c07c1f2b53a2097899cbd7a925f3",
         "normalizedSha256": "d5068e7cf9381eb28888e7e8766608af2b24c07c1f2b53a2097899cbd7a925f3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/common-404/_astro/extractFromInline.8236ead1.css",
         "type": "stylesheet",
         "sha256": "8236ead17cbaf2ef65fe1ac4040bd1c0afce6ccc726a002c7a1cea60315de7e4",
         "normalizedSha256": "8236ead17cbaf2ef65fe1ac4040bd1c0afce6ccc726a002c7a1cea60315de7e4",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/common-404/_astro/FragmentCommon.CSKlce6z.css",
         "type": "stylesheet",
         "sha256": "cd5fc45ff381cdfb0bf2163666670494f952c14ffe7926806811fdf8b7b82828",
         "normalizedSha256": "843f73dfa42cfde34ee1689ba905e21ff2f62b18d52dfbf6c37090e5574b1e4c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/header/_astro/extractFromInline.beff48a0.css",
         "type": "stylesheet",
         "sha256": "beff48a0aa3b0522db59c507af7b4d99f3559a6e4bffd09f9f61fa2cc93bfe8c",
         "normalizedSha256": "beff48a0aa3b0522db59c507af7b4d99f3559a6e4bffd09f9f61fa2cc93bfe8c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/header/_astro/FragmentHeader.CqfI3irx.css",
         "type": "stylesheet",
         "sha256": "fd7cbced232d821b9d1799eaf1a2cd0ba59f35fe30799c6115f012bdf4cdb71b",
         "normalizedSha256": "144d7161666faf77c57ad6dd52540639fece9819f3f212c72a56f3dca0088ac3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/footer/_astro/extractFromInline.beff48a0.css",
         "type": "stylesheet",
         "sha256": "beff48a0aa3b0522db59c507af7b4d99f3559a6e4bffd09f9f61fa2cc93bfe8c",
         "normalizedSha256": "beff48a0aa3b0522db59c507af7b4d99f3559a6e4bffd09f9f61fa2cc93bfe8c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/esi/footer/_astro/FragmentFooter.DSmvNATf.css",
         "type": "stylesheet",
         "sha256": "b8948cce4baefb442d6da9565eb4dec56290538d5df7cf9d1b95f19f5f90a1f3",
         "normalizedSha256": "fd1bb8c582ceb1813d97ac55bccfebfbf7ed2de87527be86b2e914d5b6f626c3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/404/_astro/extractFromInline.beff48a0.css",
         "type": "stylesheet",
         "sha256": "beff48a0aa3b0522db59c507af7b4d99f3559a6e4bffd09f9f61fa2cc93bfe8c",
         "normalizedSha256": "beff48a0aa3b0522db59c507af7b4d99f3559a6e4bffd09f9f61fa2cc93bfe8c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/global/en/404/_astro/NotFoundPage.B0Aw5rWf.css",
         "type": "stylesheet",
         "sha256": "072de4278683bd6ecf0b2d458292a173f3a419a9be7d52f64b2774317213e49a",
         "normalizedSha256": "ec822ceb64cc3ac410443232521ef5cf7ceb7f3d1c037882d1986d44982263af",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "motiva-toll": {
     "domain": "motiva.com.br",
     "loginUrl": "https://www.motiva.com.br/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/_next/static/chunks/3t-7dci--dol5.js",
         "type": "script",
         "sha256": "d44f549681d262a7f4d6b5b32e11f3c287603bea628cbd4c9f0fa7b18214133e",
         "normalizedSha256": "1f65d4156e11b7262f1dd0cab85695c3d0311bfa949a0dcead8d357664ab88e3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/2z3p6e1c3_ygr.js",
         "type": "script",
         "sha256": "9a685d18fb3e33ed4e0b88deb96ffe44546585ffa50d4c5831433b59f0f59529",
         "normalizedSha256": "909f32ba57040a00c48c9341cdafd962211ee4ef81da34b126d64a79e74202c8",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/3wyxe2qx65-ef.js",
         "type": "script",
         "sha256": "03a6728ed28f152eb873b7d491de0957fddc46599bba2204ea3a2157985dbcfa",
         "normalizedSha256": "9867657a77aa9032aab281d4743bdbf7a7d5cd10370070ba769f5ff9c92ed7a0",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/318qssz22zx6r.js",
         "type": "script",
         "sha256": "17934bf464479c0f2f27a0ebf65ad1a0e7ee9d0b1c72981c18fadee46129fde9",
         "normalizedSha256": "17934bf464479c0f2f27a0ebf65ad1a0e7ee9d0b1c72981c18fadee46129fde9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/turbopack-077hmtqrhcoji.js",
         "type": "script",
         "sha256": "3f0ba0c36a0758d76b55b6717fd77e65f46ae1295bb22fa441476e1eb7854d51",
         "normalizedSha256": "2c12b2490a6845847d2e6f8f62d7388208aacce2f3fc06f3f61deb3983d585cb",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/0iwik2vbqxuqp.js",
         "type": "script",
         "sha256": "84dcb5f3dd60e21da283788d269e9c8b52569f1765a57a5ea5113eecf562686e",
         "normalizedSha256": "84dcb5f3dd60e21da283788d269e9c8b52569f1765a57a5ea5113eecf562686e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/_next/static/c5bcgkb_NXOtWAKDP9Ya_/_buildManifest.js",
+        "path": "/_next/static/J5EAoHSv_3LJ_j92y07Ar/_buildManifest.js",
         "type": "script",
         "sha256": "e4cd8d9db685345ab67c3d52c62f148aec3ca06fda235dd6d23360545be50321",
         "normalizedSha256": "22fb947ec1deff7e656ce7fe62298feae0c97bcd6708b487b691f29ff6250b7b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/_next/static/c5bcgkb_NXOtWAKDP9Ya_/_ssgManifest.js",
+        "path": "/_next/static/J5EAoHSv_3LJ_j92y07Ar/_ssgManifest.js",
         "type": "script",
         "sha256": "82706820c8c0437acbbc0982d8a76396745e03cb3f111a81069479f310ed50d5",
         "normalizedSha256": "82706820c8c0437acbbc0982d8a76396745e03cb3f111a81069479f310ed50d5",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/_next/static/c5bcgkb_NXOtWAKDP9Ya_/_clientMiddlewareManifest.js",
+        "path": "/_next/static/J5EAoHSv_3LJ_j92y07Ar/_clientMiddlewareManifest.js",
         "type": "script",
         "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a",
         "normalizedSha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/23-c195vge1ko.css",
         "type": "stylesheet",
         "sha256": "47131793721deb945eefdb7300da8cdab8135e2ec67bb7126021577381420e1f",
         "normalizedSha256": "e8a3d4c161473cf7f81560738c620e3f1bffe6904be105afddbfd5488da6c54f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/45aj5hy7oimc9.css",
         "type": "stylesheet",
         "sha256": "d6151f5c66544e5a4062559e8eda17d54938a223bfeb8a969916f569c742bba5",
         "normalizedSha256": "130e8476f472070414611ae215cd5cef4c797654a1b736de8db3564df5c3f438",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/2e-v47isi6lq6.css",
         "type": "stylesheet",
         "sha256": "da9d11ed9f2a3e365291b50aef6af50fa99c9772e3ef852daea3eca07750d7ea",
         "normalizedSha256": "5c16a454941752c74ba0a915d6e315e5a7a6d432d89c4c748a78e15ac4b1ad74",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "itrustcapital": {
     "domain": "itrustcapital.com",
     "loginUrl": "https://www.itrustcapital.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/cdn-cgi/styles/cf.errors.css",
         "type": "stylesheet",
         "sha256": "84e3c77025ace5af143972b4a40fc834dcdfd4e449d4b36a57e62326f16b3091",
         "normalizedSha256": "02533597ad7ecef562a1326d1da66e55e0925e225c2bee2348220e5fb8eb5abb",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "scotiabank": {
     "domain": "scotiabank.com",
     "loginUrl": "https://www.scotiabank.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.vendor/sanitize-html.min.85c630aad77be2465067ea4b86624852.js",
         "type": "script",
         "sha256": "56560f11182b214e54afd590c3de3e2fcf1ba311faab75d6d29644a3f5d409ed",
         "normalizedSha256": "2319bde763176625e3971e8f7a5b5007517e979f100c4d6f755ceabe9b382ed9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/sbr/clientlibs/bns.vendor/sanitize-html.min.ac565b75cd5355f3847910dcbedc1b91.js",
         "type": "script",
         "sha256": "56560f11182b214e54afd590c3de3e2fcf1ba311faab75d6d29644a3f5d409ed",
         "normalizedSha256": "2319bde763176625e3971e8f7a5b5007517e979f100c4d6f755ceabe9b382ed9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.search.min.c93f49bd4b6e39c554a0e3815e8b1c94.js",
         "type": "script",
         "sha256": "64fd4e75c9a357935c72c0d456bdfa016e21508838cdf9d6feffd372aab25af9",
         "normalizedSha256": "dd888022c4f3c6386c80b37420f2e604e5eb5ab64e631ccba9300122ffb76ce6",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.brand3-hero.min.bdd3f2338e080305f507006e99c56ce8.js",
         "type": "script",
         "sha256": "8de3ac15cf75303c5c724e95f750007d96b60a4343ea204e8dc9de3a0a1c4e2e",
         "normalizedSha256": "db471d341705e4e24d1582bf0d675f80202b5d014f54fe6c20158cefabe02abc",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.gridrow.min.d089a015ce2dbfc065c52781f59908c6.js",
         "type": "script",
         "sha256": "0556e629bec18f135d4a7c692af4deea47777d23847009c3eee6f53a2e19ec44",
         "normalizedSha256": "0556e629bec18f135d4a7c692af4deea47777d23847009c3eee6f53a2e19ec44",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.vendor/misc.min.dc960f08e8dd74fd1923587032c797ba.js",
         "type": "script",
         "sha256": "105a0303f7926c30d655d8bd0b58814a130e565276d71eda17704f62b27b8736",
         "normalizedSha256": "327129d078f0071e64a8e592297aac3ae730c6273c528dbb0cb7ab6276ebcf20",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.vendor/accounting.min.24a82d9d7ad238c45209372f58b65b33.js",
         "type": "script",
         "sha256": "bc81341dc03bef5fe1bea592030cd20ce15618b0c68ca8457c95278370d1c84e",
         "normalizedSha256": "9d2e2329c358b0eacebfc65f69d5c0183f0a893d1ca9b4b3dc9597141e41d2a9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.dynamic-tokens.min.1d3f372d2329c8230dcc551fa3186691.js",
         "type": "script",
         "sha256": "f1dd93f95b72517c0f6bcc9126b3847251dec15ff221c30d9c5dc5523901d429",
         "normalizedSha256": "b70a397832778c9b6afab0b09d9f5fb15c3631761b9137e6419ce11b2a146685",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.bundle.min.ff2ab9b607388a44114da818f2a2856a.js",
         "type": "script",
         "sha256": "7d04b73ed5801220f5273e27e29484dee0fff96dd28de7da19076b913b37cbb2",
         "normalizedSha256": "2eecedf9c6b11d6e78e3c6830f616706ad1346931e5b0e77efe2ea156a6b88a9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.back-to-top-btn.min.0be43d5e7808958097122bd019fda6fe.js",
         "type": "script",
         "sha256": "4ede5be035dda0b608da1674dbb9c1c9b7fd38c50df647e2dbe7dc0c40e7951d",
         "normalizedSha256": "4ede5be035dda0b608da1674dbb9c1c9b7fd38c50df647e2dbe7dc0c40e7951d",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.template.min.f8538272c69a547c7efc3361f9de28ce.js",
         "type": "script",
-        "sha256": "9efbf1638a802ad70bf7d6642f05f45237ce5b777257d62d6966832f42796500",
-        "normalizedSha256": "d4f20493d85f5744f5d6ee0e852793b7f9cfda9ff9da23a209cb226fb67aa70b",
-        "capturedAt": "2026-12-13"
+        "sha256": "2edde019b82e7b7afaa5bdcf40aa76ed8df0eeb32199e0276ad5c813eb6c4231",
+        "normalizedSha256": "5679f597d2302b31ddf56336d11430f6c92f8b908cdf58fb8e7c45c6de8ed01f",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.vendor.min.302834738a1d8dd1c3b5b3ba5b36989c.css",
         "type": "stylesheet",
         "sha256": "1c021d70371fa9365d89ac59c4d1a468a724fb567fc919204eeda1cf40ee3b34",
         "normalizedSha256": "562faa869a2b297f2e76d71190572b60e19799e5f1a51620987c8a5b487f46d5",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.bundle.min.ac7f4e430e96e075472154a5d30001cc.css",
         "type": "stylesheet",
         "sha256": "657a17af2c44748df7ceb3bb2553098c9fbd86b4ae3c023000c5f2bd6035b2ea",
         "normalizedSha256": "939899ceb805fe4ef5fb542b1237192c67cebb49f1a1afd57f2b529f1a9d5f4d",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.back-to-top-btn.min.d3438efebecfaee2b46c3cd56d0d97cb.css",
         "type": "stylesheet",
         "sha256": "fede95628628a393f26f6f1db4ab91448e4b75919603a8fbef3e63c9a810cf81",
         "normalizedSha256": "431259034a0b0e65b663783359b8144db812142f0dbd63d8f9a8a88cdc622678",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.template.min.c56a94314c24cce6d4d6db7ff158fb60.css",
         "type": "stylesheet",
         "sha256": "78845dd70825d32bd70394c2ea2194337f2aad1dc918e1d70e6d05bcf587d1f0",
         "normalizedSha256": "f4fe5aa8bd4cfc852a2ea6242f9260fa5b84b33c7b8a1e50621c5b635b4bb50a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.font.min.46d54a1e3a6b836ce53ce9426db6cf02.css",
         "type": "stylesheet",
         "sha256": "0a1ce3c814bb9f7c9f2516d60018bc0b84719f983c6e47ecc4e26514bc4399f4",
         "normalizedSha256": "6be550bc60aad67ccc726e57981c51bb9caef259ee51ff8d02ddac4aa1708e4d",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/scotiabank/clientlibs/bns.search.min.30b82c871fea838484097f79ee0336a7.css",
         "type": "stylesheet",
         "sha256": "c0ffb848836d6096a9ffdf2aa9825056b9e5bf94c9d070faaaf77cdfa8051c0e",
         "normalizedSha256": "c4fe7a5bd15f0e656cb44fbc2f31a146eb859c77fe3e1f6cbfb9636088a68b0f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "swedbank": {
     "domain": "swedbank.se",
     "loginUrl": "https://www.swedbank.se/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
         "type": "script",
         "sha256": "a70adfeb1a10c201973086126623326eb8056f399fce35db23e10513739c5d94",
         "normalizedSha256": "a375003a0e9c3be670d03a0af4e1bd2f280e0b25f281d0144d50e079b61ff2ab",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs/external/custom-elements.lc-e1407dd2d30939f2b64be1d197c256f3-lc.min.js",
         "type": "script",
         "sha256": "e5d05de159450dabadeb4336f45250863bbac3790cfad2c73ad40b30c3903d85",
         "normalizedSha256": "885c0af513fbebd4e0c262c4c7413720ef303708360363f2eac8e8f085f69b4a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-dark-mode.lc-2b836eee388e08b9ef8d2e6edd029e5c-lc.min.js",
         "type": "script",
         "sha256": "d0f78b8f9e1649fe725731ae682bf1ca8cfc19e23b233c87f5402e2f043aa27e",
         "normalizedSha256": "d0f78b8f9e1649fe725731ae682bf1ca8cfc19e23b233c87f5402e2f043aa27e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-virtual-assistant/resources/va.bundle.2218e6ea.js",
         "type": "script",
         "sha256": "2218e6ea3ccffa480d5339389186d521ac28c853bcd13d978b16d3b247dc126d",
         "normalizedSha256": "e4d42661d38f85d1855a6957d7e83e1c641dbbc4e324d2c72c70e6d82a2ea494",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-event-controller.lc-9182ade182d66ed4fd6ab7b628019493-lc.min.js",
         "type": "script",
         "sha256": "f0ae36c561bbfc8083a515d6ad9ad8f8740e1fcd30e67a5cd68782efc2f5c9af",
         "normalizedSha256": "f0ae36c561bbfc8083a515d6ad9ad8f8740e1fcd30e67a5cd68782efc2f5c9af",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-editing-mode-controller.lc-5002f23dab11ccc8ce67f28d98d95944-lc.min.js",
         "type": "script",
         "sha256": "700a1ad94a1f7d4fa6992ac415a6c7eb441899fb83e836340547b4a0ffc3f9a2",
         "normalizedSha256": "700a1ad94a1f7d4fa6992ac415a6c7eb441899fb83e836340547b4a0ffc3f9a2",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs/clientlib-static.lc-4aa962c02c9af6c4b67dbe39e6e7afb2-lc.min.js",
         "type": "script",
         "sha256": "fcdb013ca21a8ea0d2b86761f2f81ae90719da1227f6a0dcf66ad92061d83153",
         "normalizedSha256": "451852e1e1b207c222952a7709855ab357ebdca2911028e47d7893b9236b6e28",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-icon-breadcrumb.lc-46bfc66eea1f8db3cfd0e2ebb32adee0-lc.min.js",
         "type": "script",
         "sha256": "7fe9767f583756bb5172071c3c98d269551563275c89f1dce3ec7f2ff8eaae74",
         "normalizedSha256": "8410d95cf6f8fe2043911069048336767964216f8ee2ebe1d9aa0f2f1f605296",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-breadcrumb.lc-69de6a2c178f828d8ded253eda6f4a80-lc.min.js",
         "type": "script",
         "sha256": "b656ce3d8979f45dce9aa0f9ef956d944550658f5de7851b016b0f68d3ce5a63",
         "normalizedSha256": "b656ce3d8979f45dce9aa0f9ef956d944550658f5de7851b016b0f68d3ce5a63",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-smart-app-banner.lc-610989c4631ea051c9cda6905cb21492-lc.min.js",
         "type": "script",
         "sha256": "1702804c40ff06da7972d5cb914fa61ffae3685e32608e8de888d74e936fc990",
         "normalizedSha256": "0bcc9a70ec7f2b245a33ba3b4314695653057b9143559040888f5f14ad5c0cf5",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-virtual-assistant.lc-ba6eae7338c4bbf8bd5ec0d7a010fa53-lc.min.js",
         "type": "script",
         "sha256": "cae7f06877ba8c841bdb11261b4b6b56363e38bba5032d24d71ebddd7eddf776",
         "normalizedSha256": "cae7f06877ba8c841bdb11261b4b6b56363e38bba5032d24d71ebddd7eddf776",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-virtual-assistant-init.lc-1c3fef6f1afcda69a150d4b9bda7707c-lc.min.js",
         "type": "script",
         "sha256": "6441cf284f8baf23e21bbc3a013e875edc08601648fb495ab4a1ddbfafbe9eb0",
         "normalizedSha256": "6441cf284f8baf23e21bbc3a013e875edc08601648fb495ab4a1ddbfafbe9eb0",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs/clientlib-static.lc-2366280e18a6e0661848ecd2b3c1200b-lc.min.css",
         "type": "stylesheet",
         "sha256": "ac7f8e28730c8aad54956642b2b039d97df26de58ac533e456204d614055a74d",
         "normalizedSha256": "82b9785ed4d69adbd1aeacfa7e0d4b390565d7da81e9697a302669dc7f5db518",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-icon-breadcrumb.lc-84b2fc8355f4e8f4d6be1406a9f5dc8c-lc.min.css",
         "type": "stylesheet",
         "sha256": "81df6d8c12c8ef1bd4a4406b0fc17d511c690f3c593bcd5bac1828eb4933b85d",
         "normalizedSha256": "81df6d8c12c8ef1bd4a4406b0fc17d511c690f3c593bcd5bac1828eb4933b85d",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-breadcrumb.lc-0749ccb8993d8931666bb515a1137f4a-lc.min.css",
         "type": "stylesheet",
         "sha256": "9ffb581e26531f7d27b3d0abf7c57b7c39aab5290bc10e08a6641ca881baaa43",
         "normalizedSha256": "9ffb581e26531f7d27b3d0abf7c57b7c39aab5290bc10e08a6641ca881baaa43",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-smart-app-banner.lc-b889eee3db992fbfacfeac800e808a49-lc.min.css",
         "type": "stylesheet",
         "sha256": "a24b6289c4d344437b5f08e70b133524a4374c3d6cb87115049b2c7c23e38a34",
         "normalizedSha256": "a24b6289c4d344437b5f08e70b133524a4374c3d6cb87115049b2c7c23e38a34",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-decorative-text.lc-4f86c90ea4a0eb62774b760097691f6d-lc.min.css",
         "type": "stylesheet",
         "sha256": "c7ac8293ba0dc07ce8f2e736d393caf26c81a4a06afd8eaf9aef3a187dc2c485",
         "normalizedSha256": "c7ac8293ba0dc07ce8f2e736d393caf26c81a4a06afd8eaf9aef3a187dc2c485",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-dark-mode.lc-4c3f0eedf774b1b9b6b055486afa0636-lc.min.css",
         "type": "stylesheet",
         "sha256": "75659d0edd4955cc98f17c8ec8b18e46740bec05c442d81c5487546879c8383c",
         "normalizedSha256": "75659d0edd4955cc98f17c8ec8b18e46740bec05c442d81c5487546879c8383c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-virtual-assistant/resources/va-assets-633634f4/assets/styles/va-shared-styles.css",
         "type": "stylesheet",
         "sha256": "be5c38d61fee08755fede9b475ae3798711935115961e80d5c15aedde1fc3fe2",
         "normalizedSha256": "05147c4ce2a4105c90c0db81d041d04112dbcf014c95c78ad18b6e4c94f90e9a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/wcms/clientlibs-frontend/clientlib-virtual-assistant/resources/va-assets-633634f4/assets/styles/va-styles.css",
         "type": "stylesheet",
         "sha256": "649790bcfddc5b34700f6480dbe2b97d665ff67ae11c14cf05f2b585674d9855",
         "normalizedSha256": "2f382572d2d4224a8f874029fd9574d33a6ead44e91a0eec0a380a37107d2070",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -1615,98 +1608,98 @@
   "geico": {
     "domain": "geico.com",
     "loginUrl": "https://www.geico.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/g8k4m/",
         "type": "script",
-        "sha256": "d78e07c3da93c0a0b60ae59bfa343ed830377bd6fa54367269655fd9f692d66a",
-        "normalizedSha256": "25fce9e4fdb853b99e3420cddfe7aeb13ed3ab3b0eb51f8e325ed315ecae2b38",
-        "capturedAt": "2026-12-13"
+        "sha256": "21ff1665a85b16258f3fed4088b81cf43ecccb3aafc12d971f93d399a2f2d338",
+        "normalizedSha256": "f6cb708a3a96280a79decdf483d4f95931553276933829ef2c8c53c0d2bfc654",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/scripts/snapchat-pixel.js",
         "type": "script",
         "sha256": "161099e985ea0f578ddb31f56730c08570b600f1556aae7a200183c1c5fde3ab",
         "normalizedSha256": "4fac05b543630c1b5ed0f0d2437e7ac748528ec2c9208747ba694285ba018bae",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/scripts/design6/cache-base-js.php",
         "type": "script",
         "sha256": "def34e2be77db00ca4a84679b6b70e1fb9f52b00bca7fde05b4848f759b3c42a",
         "normalizedSha256": "38bc5c57fc3c96284f79adbbb67e7fb13e63f16ceaf39c53a0e860b0b056034e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/scripts/design6/global.js",
         "type": "script",
         "sha256": "7244bbc874d326dc3f56640a5c114de9463e677099ff514969225feab4204ba0",
         "normalizedSha256": "1cc6e500519eed28fabc4ed3e7f2278abe5807a7c00da6ccd61b710c9b94282c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/scripts/design6/subpage.js",
         "type": "script",
         "sha256": "753807b69663fdbb0557599974e2edd617075e22b89157734190321a59661c6f",
         "normalizedSha256": "f50872e583e2e8958615c3caee57a3a5b611ec3e86e2df44ed620fd2dfee347a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/scripts/design6/gabby-launcher.js",
         "type": "script",
         "sha256": "b6332ff20438f817dd8e43c64b025872270269c833176dd21681103ca5d11edd",
         "normalizedSha256": "28a13b4a1ae39ceed35e8cc306b05f61157fb9f220a67af7e6f748928e3d0e27",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_Incapsula_Resource",
         "type": "script",
-        "sha256": "5c2cc523a6abc3046b5434f665e47d3798d92b2270b1418eeb8fa5a87a9e4006",
-        "normalizedSha256": "5c2cc523a6abc3046b5434f665e47d3798d92b2270b1418eeb8fa5a87a9e4006",
-        "capturedAt": "2026-12-13"
+        "sha256": "dfd4ab239cb942df886992c0010e51fd0e365e305eb450367b8c4423864840a2",
+        "normalizedSha256": "dfd4ab239cb942df886992c0010e51fd0e365e305eb450367b8c4423864840a2",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/scripts/florida-zipcodes.js",
         "type": "script",
         "sha256": "0d2147bf811d7bda234dc5ccfe9b5bf948311b398d74da9f00a9bc7870d76a18",
         "normalizedSha256": "a1eaafd6c2a555d384ee113b0ce8f2d9910ba0aa7df5773b905f0133baf17384",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/css/design6/cache-base-css.php",
         "type": "stylesheet",
         "sha256": "ac6df098ce33aa79ce0f380e86c90f2585ff134cefa73fef3030f85976cc1a72",
         "normalizedSha256": "0a6727e3a4fd77dafd611eaf0ee8a71feb498f3c133bc2917ed59e845079451d",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/css/design6/geico.com.css",
         "type": "stylesheet",
         "sha256": "84b66917cec080bfcf47fd0e80546136437c2951ea3af8c88c25d5c09e950dda",
         "normalizedSha256": "c1dfc13f05332ad8f877116a0486c50597d3579ecf941747684cc56e69607623",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/css/design6/gds-nav-footer.css",
         "type": "stylesheet",
         "sha256": "cfe1bf8f2bcca1aba20ff92111ff7a91622d6aded4d41d17d3053de1f9edcf02",
         "normalizedSha256": "6c6ffb2d59536804ed862dded5b952aa5a4f56da1431b39d03716afcf5d9f77a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/public/css/design6/subpage.css",
         "type": "stylesheet",
         "sha256": "08f9a5b6cfcdd42e35ba1ada30b3c7c0630748470cbd6dd0704a3c0c059a9652",
         "normalizedSha256": "ccd63ef59a7713281ef79060e9d1247c3bcab346474244837bf8a28385b54661",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/includes/livechat/livechat.css",
         "type": "stylesheet",
         "sha256": "dad96a63cd6040b11a904e14ed0189aa2106609ada2d03bb00c48148f49a9957",
         "normalizedSha256": "c1caeb3876e3fe64a09e16271015038fce9133571ea19dbb3888bc74b3a7f3ea",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -1769,140 +1762,175 @@
   "discover": {
     "domain": "discover.com",
     "loginUrl": "https://www.discover.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/etc.clientlibs/dfs-cards-portfolio/clientlibs/clientlib-head.min.ACSHASH0877a465ede14bfdf1735ee2175636bd.js",
         "type": "script",
         "sha256": "e432e4ba6e75f4c4bd34e418e35650eac4f7fb5b3965823ed33734215d7cf1a5",
         "normalizedSha256": "249975c5ad380f279f57db137cb9fdc44eba95b7a255e6840e5ec8a7c882a70f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/dfs-cards-portfolio/clientlibs/clientlib-base.min.ACSHASH99a14f1f4fb05d1df5a963ceeb5d2d72.js",
         "type": "script",
         "sha256": "f5f2ade7428dc6afca03c8672ffa278e175ab9517752fcbaf6303d2c218dfd86",
         "normalizedSha256": "7fc78ae8d08e1ff4ac3cd83935574b2a303993a71824590278fc9965e84738ce",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/content/dam/discover/en_us/gateway/js/itp-menu.js",
         "type": "script",
         "sha256": "f8f674af542b4bd24d6092a4d0da0b1bff8f9ec3919d2f2068c1316a40028f61",
         "normalizedSha256": "fc5e4a564db15fe21c6d72d9f894ba8fbb2e203365a20d1265b9cd25f9e54a93",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "interac": {
     "domain": "interac.ca",
     "loginUrl": "https://www.interac.ca/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
-        "path": "/_Incapsula_Resource",
+        "path": "/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js",
         "type": "script",
-        "sha256": "1c7cfed238771dcaf2a8c0f45e6755cb752df881c471a3335f3407f9753b0e3f",
-        "normalizedSha256": "1c7cfed238771dcaf2a8c0f45e6755cb752df881c471a3335f3407f9753b0e3f",
-        "capturedAt": "2026-12-13"
+        "sha256": "a465b19e8efc7727676aa0c831b8e9ab4ed9963f723325e1d0518d2bc075e12f",
+        "normalizedSha256": "fe7b917795ab5af2d0839228c2e0a4e7a44b9f0ec72f715d8e1c0df3e77a03a5",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/wp-content/plugins/webtoffee-cookie-consent/lite/frontend/js/script.min.js",
+        "type": "script",
+        "sha256": "31df47bf00cff7fe2981940a5b8a17c99b3d349a38737a3af917a798577a4823",
+        "normalizedSha256": "3ca7f8602389455b2e7efad14310a59c3ea5d643673deffd05f1886b94987c00",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/wp-content/plugins/abm-locator/js/al-front-script.js",
+        "type": "script",
+        "sha256": "c2cfe216ef1e31a55624e874cd848e5da8ed1121338d0bd28b038f813aaa9150",
+        "normalizedSha256": "ed8d46ce45d87834a01b586a4655582d2be6f5b4db81bd7e6f1189e78f0fbd9e",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/wp-content/plugins/wp-smush-pro/app/assets/js/smush-lazy-load.min.js",
+        "type": "script",
+        "sha256": "630884f7b1865ce1fd695c8fb833cc4f1e898752ade9616d86d8bc5cd704043d",
+        "normalizedSha256": "630884f7b1865ce1fd695c8fb833cc4f1e898752ade9616d86d8bc5cd704043d",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+        "type": "script",
+        "sha256": "f40767552e5e94b2d5f9a65d7f640cfa7d225298023dbd682095e040809a3d1a",
+        "normalizedSha256": "f40767552e5e94b2d5f9a65d7f640cfa7d225298023dbd682095e040809a3d1a",
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/wp-content/plugins/abm-locator/css/al-front.css",
+        "type": "stylesheet",
+        "sha256": "6e0e880868a412bdd3cd6d846ddd361e5361bc43f2f30711212221349a6d414e",
+        "normalizedSha256": "49a9f7dd3a339ca2a176a61656b3aac6adc5596e14564e78bcea3e5af2ffe881",
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "bet365": {
     "domain": "bet365.com",
     "loginUrl": "https://www.bet365.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/cdn-cgi/styles/cf.errors.css",
         "type": "stylesheet",
         "sha256": "84e3c77025ace5af143972b4a40fc834dcdfd4e449d4b36a57e62326f16b3091",
         "normalizedSha256": "02533597ad7ecef562a1326d1da66e55e0925e225c2bee2348220e5fb8eb5abb",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "roblox": {
     "domain": "roblox.com",
     "loginUrl": "https://www.roblox.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/js/utilities/bundleVerifier.js",
         "type": "script",
         "sha256": "f5641e111fbcbc519c8b140eed0015e4e6d0346d9a1b6e57959e3268de21653c",
         "normalizedSha256": "cc115a6d7e4806c3c7ddb2b964bf55a1f2f90799de1dc3200d355640981db200",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "playstation": {
     "domain": "playstation.com",
     "loginUrl": "https://www.playstation.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/assets/telemetry/loader/latest/unified-datadog-loader.js",
         "type": "script",
         "sha256": "f8b0b7236c6daa829e61e09cfc748b184ab4ec644719bb233cecd7a1f0ac2532",
         "normalizedSha256": "51d0aaf96af5bfad79b5a65418a88e63563f40fe3894b14e574da4fdbae02512",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/global_pdc/clientlibs/auto-clientlibs/pdc.prelaunch.lc-a35fed6b2a46c7bf198392dca6ea93c1-lc.min.js",
         "type": "script",
         "sha256": "ab78fb99f40a04dba2dabc7bb44d784d339f6f52ba29526699df478905d5788f",
         "normalizedSha256": "8984b507e372ded9d3435f4539cd05cbbd237960b16996fde7ee596b4be29d03",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/global_pdc/clientlibs/auto-clientlibs/pdc.vendor.lc-2dda815ad00141feb831600b777f8e2c-lc.min.js",
         "type": "script",
         "sha256": "f3a6c663d529f3b90e2ebad7d917608b79768cde13cb9273b920d50e51a195ef",
         "normalizedSha256": "57ef909ec65c119ced442adcfad9200887fbe6d97c80f69281154adae87749f5",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/global_pdc/clientlibs/clientlibs-inaemvendor.lc-1906b6b40eb1af2d785c3c0a27a22596-lc.min.js",
         "type": "script",
         "sha256": "fb72d6b45f421c975b7b9fbd1cc874733e7475d5fafe0c88ce157bef06ff511c",
         "normalizedSha256": "0b801e6abd89f0d0d615297dfc809777e4be1b158701ffc866f3b1db2edeed4b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/global_pdc/clientlibs/auto-clientlibs/pdc.preload.lc-7db090679c6b5e05ca24b96f4b62d098-lc.min.js",
         "type": "script",
         "sha256": "d78943a908a69ec614faa75deb368f30329c3295dd2a04f5ec151e5bf44045c8",
         "normalizedSha256": "56125ffb055b1606a1a10683a0b65a1d4ec16fb96b21820b05f5e46ac4e2f15d",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/global_pdc/clientlibs/auto-clientlibs/pdc.designkit.lc-2570f713912c45c7c93d7bec4e03856a-lc.min.js",
         "type": "script",
         "sha256": "d775c130cfebed2da3bc968fd1e228369a090cf4af87e359e321fe28ca54115d",
         "normalizedSha256": "6fd681952fe1ce00487b24d3295c6a429ccc6da1652abdfdc9d73db2eb67e6a1",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/global_pdc/clientlibs/auto-clientlibs/pdc.banners.lc-3e7651241118611878445a27bf23aa25-lc.min.js",
         "type": "script",
         "sha256": "61aed0f5dd519117deecbb31b8c96a51eede21b6deee327906693f9010a8365f",
         "normalizedSha256": "0f430b90cc5d9d399e54ebbad16bcfe9bf7d01ee10c70b21b904521738339d24",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/global_pdc/clientlibs/auto-clientlibs/pdc.vendor.lc-b15b2d0dd1b144f1f2cd1682e6936d8a-lc.min.css",
         "type": "stylesheet",
         "sha256": "0d254567ec9b954549fb1b10a4199d3610bdb86df9b2c4adfbd7c0ee7d7e702f",
         "normalizedSha256": "3e9e3c340154648e8d72fe0b8617263fb67681c1cb64c16971daedbabad3084f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/global_pdc/clientlibs/clientlibs-jetstream.lc-df7da23403d0b0808157ecd6043e8f4b-lc.min.css",
         "type": "stylesheet",
         "sha256": "974f33b43cd3f34430a1e0c5066cdf5ab5808c5932f8b9065db935de51e266c1",
         "normalizedSha256": "b5afe4fa96eaf9c87bafe114c1da772624d19d9a9b23c64cf54c781428e66165",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -1923,280 +1951,280 @@
   "nintendo": {
     "domain": "nintendo.com",
     "loginUrl": "https://www.nintendo.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/us/optimizelyjs/6623157105197056.js",
         "type": "script",
-        "sha256": "38eb7eff4f31daa5ced75bd9aed3f9527b730b660fc23d3f90fa442e060b742e",
-        "normalizedSha256": "b6438085f37553e516287ce99127ed1f84fa28f5de451b04f8c2e1be9ef62599",
-        "capturedAt": "2026-12-13"
+        "sha256": "004f3bcad05b15e065652221c7f141033353ff56213f7c3d289988092b84fe1e",
+        "normalizedSha256": "3358c2b55cbd8c5047279bbe8000096bfcfd91bc9b3a918acbf8fe6ecb733e14",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/us/_next/static/chunks/framework-d58543bc8e332f02.js",
         "type": "script",
         "sha256": "bc5de1b80fa2535922749e3b2c2a7522954c58714383c5bc29f3165667152f1a",
         "normalizedSha256": "8fffeaa1579d44ce20bc6cedd2023b0617cada3687d9ec2dca9fa8cd38053ada",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/us/_next/static/chunks/main-038dcbb7334cada7.js",
+        "path": "/us/_next/static/chunks/main-db7b809d591af728.js",
         "type": "script",
-        "sha256": "41af5c79a00903809b46c83b750ed718415d89c1338195d9c72f6d82a0572748",
-        "normalizedSha256": "def28afb9a6430acde86981319279f9344515b9efafc0de99397c8aefc176dfb",
-        "capturedAt": "2026-12-13"
+        "sha256": "1f50519be4c38889510297f69b4a3d79d934f19efd329e57578aa000b42abcef",
+        "normalizedSha256": "df7e368f671292cf16914bbfaebd18502711d7ed6ea877b4a4227e772285b239",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/us/_next/static/chunks/82060-c961097e9ce0bd13.js",
         "type": "script",
         "sha256": "96f845393b2d8504bff08834bfb5e1d74cbf39177e8cd154f99c74e8d0cd227c",
         "normalizedSha256": "20f74f26e024f5297d2798961b8a6bda6934b8b77037aa01256ef9c840e0ab16",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/us/_next/static/chunks/pages/404-35cdad19c874f83e.js",
         "type": "script",
         "sha256": "3c19e81c3c73f2ce0904dfb16f165a91801c16abe165abcae0bcb9700a4089a7",
         "normalizedSha256": "ac6b8d31292c3e03609227792d5d02b4c3160fd861533188245ffeb133300898",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/us/_next/static/lW2OfeTwX8BU2Epxw5TON/_buildManifest.js",
+        "path": "/us/_next/static/Bf7_twB4wulZeek172q0O/_buildManifest.js",
         "type": "script",
-        "sha256": "0530e0fc409e3726c80fe7d68d4f1050f419480b4cef6a33d73414b94e2ae4be",
-        "normalizedSha256": "0530e0fc409e3726c80fe7d68d4f1050f419480b4cef6a33d73414b94e2ae4be",
-        "capturedAt": "2026-12-13"
+        "sha256": "1de2aa5a57b6ba5018651dad6489e7b050b2ba65b7b35be03a823a8d556e322a",
+        "normalizedSha256": "1de2aa5a57b6ba5018651dad6489e7b050b2ba65b7b35be03a823a8d556e322a",
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/us/_next/static/lW2OfeTwX8BU2Epxw5TON/_ssgManifest.js",
+        "path": "/us/_next/static/Bf7_twB4wulZeek172q0O/_ssgManifest.js",
         "type": "script",
         "sha256": "d3a1340e6ad0f391695db50833f28f1dfa16e245a8d8a3b4073dfd78de52bf43",
         "normalizedSha256": "d3a1340e6ad0f391695db50833f28f1dfa16e245a8d8a3b4073dfd78de52bf43",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/us/_next/static/css/29c47f926a58a3e0.css",
+        "path": "/us/_next/static/css/c24ba3a45546f495.css",
         "type": "stylesheet",
-        "sha256": "53714c91cdf11d5add0c00e8acfe35114773d208025e92ab3cc87b06bf3acfba",
-        "normalizedSha256": "6a54d4f7198f6a88cdc770ab7ed199b223b9e7a7109ac4950fda099f89d77852",
-        "capturedAt": "2026-12-13"
+        "sha256": "3d2a8036937975d6f9c1589b9c5a8908a87aebf566a94bc582aaadd38e20673d",
+        "normalizedSha256": "507813cfef27e4f496c2a370de158245c986318fa0c838a005b00af13ee7fda8",
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "internalrevenueservice": {
     "domain": "irs.gov",
     "loginUrl": "https://www.irs.gov/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/pub/js/js_cSO8KzWjozznw6445XZFi4nqjVofn7KtaaJMSKLm6d4.js",
         "type": "script",
         "sha256": "e5fe194c7046d47bc6984fd371de8ca67ff80aaed0c2bc13c565419a9b84d346",
         "normalizedSha256": "cbcb1039e241cc6c9b8bd8e85d1b23d15477c011f0177ab222ce3ffa381cba2c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/pub/js/js_MdI8LyPchrTdzu5L4PiPQp0Dasdxp6OLF3F5xjdURVc.js",
         "type": "script",
         "sha256": "3a33ea864b77716e196ab7cb0eebdda0d0194b85428f350639ac271be5b8dc21",
         "normalizedSha256": "8bd368e62dc6674e6b9c41e402151eff64f17dc55460a184077392e392d29a12",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/Qf9TiPTIU/sMIXlM-6/6H6AsNdX/aY/Sp7Qbb1k/fDxFAQ/VF0CLmJl/HWx6AQ",
+        "path": "/VHJAywSko/a/K7PW3MmA/fw5JNX1p5Y/X288HVUB/dXx0RTAi/VxZ9AQ",
         "type": "script",
-        "sha256": "da1c12c683e58997f08a77c66a583d517055d04fcc66c9c353ea5fe9cdfa3f2e",
-        "normalizedSha256": "175a490cb3c6a7497856e263ccf511a949a389a7c91bc436754956b97eca7933",
-        "capturedAt": "2026-12-13"
+        "sha256": "b4c7daec62ffc2d2f6ea7c1b7cbb6261c1fc444e98b06ac9c983d306c9b57924",
+        "normalizedSha256": "adefe1aea6cf2b189b984f41dca733ed48253d2ce016039104dc579dbafb2250",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/pub/css/css_h_wfxZLGbyLcoenuqQy4X1SXbNyhJkstjfK_CN2efqQ.css",
         "type": "stylesheet",
         "sha256": "9f636fef15c6ee8d2be2788067b784ec93e588902155d164b23590837b23d4cf",
         "normalizedSha256": "8f133a1251ba4d41ae9b1ff7384c94c5fb9d8ab6900336e648b764c4f138ee26",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/pub/css/css_WlAghOQT5xx4RD2X475ayfNTXU9vzg_azpPN-i_icwU.css",
         "type": "stylesheet",
         "sha256": "d3dc4ef050c08c950dbc7edbc735b47f48b51a33ed93f953f79224df4a9a48ff",
         "normalizedSha256": "15b20a13d1daf24be7ba313cc7da07b2e58f14327ba72e5304a818387d0c2eb0",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "californiadmv": {
     "domain": "dmv.ca.gov",
     "loginUrl": "https://www.dmv.ca.gov/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/imageserver/theme_10up/js/webfont.js",
         "type": "script",
         "sha256": "81016ac6be850b72df5d4faa0c3cec8e2c1b0ba0045712144a6766adfad40bee",
         "normalizedSha256": "43109b08df35335a9879c48338d802bf8090ced347dfa5ce26a51a392bf3ce53",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/imageserver/theme_10up/js/frontend.js",
         "type": "script",
         "sha256": "d1054faf8fcea0b34884acfd1d58f4af2e2b819bbb0d9918fc407ff48ba896a1",
         "normalizedSha256": "a960cd34b95cd809bee8c912620f64ed68c666222109b6e32a5390f8af19edf7",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/local/js/wsi-util.js",
         "type": "script",
         "sha256": "a1c4300026515c36557c15b12066f40463e230b9423b15add8708ba5ced82884",
         "normalizedSha256": "bab5381e486491e6cdabcaa10be65b6d9b7fe83e56472430325c2d57f7f087d4",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/imageserver/theme_10up/css/uhf-style.css",
         "type": "stylesheet",
         "sha256": "8cf13b9522d30bbb8fcf2a31236fe80ca1f2fc0c9db4ab75cdb47a0f21b9d532",
         "normalizedSha256": "c39ba796f26295061c8e97fa4ad15fba7cf71f88a29bc3d811a66d91031660ff",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/imageserver/theme_10up/css/css.css",
         "type": "stylesheet",
         "sha256": "ebcee9f408949364590580f2b753c2847373b09c84e0b7112d4c8dbc874f43ba",
         "normalizedSha256": "ee21831bceb0eb35dbb21e7234c71b578f2f3124664613a81b6dfd33867b9f7b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/imageserver/theme_10up/css/auth.css",
         "type": "stylesheet",
         "sha256": "747e02fd9411b374c331e52e6b44c8a84874d268c71388ea3d102903a65f75ce",
         "normalizedSha256": "87ed5c60eb187a6e9bdbdc8f6e1fcd7e8232205c1d4560e01d3811581a65b006",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/imageserver/theme_10up/css/spruce.css",
         "type": "stylesheet",
         "sha256": "cdf4c45c0b503c92fc9153b3fa71b9aaafb75dfc140c1ee1b266d17a3dd7db4a",
         "normalizedSha256": "34ef4c75cfba0d8124338ad4112d1bab724f34f37c98d1156544461a1bbdcb52",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "californiagovernment": {
     "domain": "ca.gov",
     "loginUrl": "https://www.ca.gov/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/js/cagov-custom.min.js",
         "type": "script",
         "sha256": "96da95d0937f7881349412c319470a67dd26f7e5c495fe3be75d54c1e7f70c0a",
         "normalizedSha256": "babb2de338b8ec6d8b02f1bfec3756932579d5e6de7e57460a08171dfd96da01",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/css/cagov-custom.min.css",
         "type": "stylesheet",
         "sha256": "7ffa7448d3fb12f676fa38bede5de3e6c9210deaf43ade48d226671836895a1a",
         "normalizedSha256": "d168551296507bf5f3e9f2f7c3a266883759a3a3544c330792beae11cf3b4297",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "ezpass": {
     "domain": "e-zpassny.com",
     "loginUrl": "https://www.e-zpassny.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/_next/static/chunks/framework-22c76c6e1a554a8b.js",
         "type": "script",
         "sha256": "81d48893d5b3863828d9a16c3816fe306f86755886375678d85b017f943b1457",
         "normalizedSha256": "22475a8028e95d701c4dd31efd364fdadccf8ee5d749ce72ccba293259e1398c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/main-4568182b68a34f06.js",
         "type": "script",
         "sha256": "af0d76b02e63c83ae9e1a7a64922a16ed129a6feab6190dab63770ad2c2ca00d",
         "normalizedSha256": "ac86abd83d2d62232df1317be2cc57369d6d47d48b06cc82d7d77dce9509e6c8",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/chunks/pages/404-d3cecc78d383e44f.js",
         "type": "script",
         "sha256": "8e558af7debe42bf35e418533b15231d43e22bfd681c52c4d22aa783c092355e",
         "normalizedSha256": "769f1c37d6c45af481a0ea124caf2589e412c5d0ad7b0d1dce99eb457453ddf2",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/_next/static/7tFBoXiKxWrU7ggd2gQEg/_buildManifest.js",
+        "path": "/_next/static/5NLF3dxd1-PbsTmaf715a/_buildManifest.js",
         "type": "script",
-        "sha256": "04e6ab50c01ba5c9e9313da0410e05dcc15aede6ca27fd6410f402fc5709ba03",
-        "normalizedSha256": "04e6ab50c01ba5c9e9313da0410e05dcc15aede6ca27fd6410f402fc5709ba03",
-        "capturedAt": "2026-12-13"
+        "sha256": "fe299a45c3aa36657cd99e2ef5a602f31b6886013dbf94e041d4d17cfcb7cd20",
+        "normalizedSha256": "fe299a45c3aa36657cd99e2ef5a602f31b6886013dbf94e041d4d17cfcb7cd20",
+        "capturedAt": "2026-12-20"
       },
       {
-        "path": "/_next/static/7tFBoXiKxWrU7ggd2gQEg/_ssgManifest.js",
+        "path": "/_next/static/5NLF3dxd1-PbsTmaf715a/_ssgManifest.js",
         "type": "script",
         "sha256": "dddf2a62aa7074604cb45180124bfdae97677c86a005a891cf36e076728faf71",
         "normalizedSha256": "dddf2a62aa7074604cb45180124bfdae97677c86a005a891cf36e076728faf71",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_next/static/css/18b4a11d5a554986.css",
         "type": "stylesheet",
         "sha256": "31d12317990189a451c701510d4ffac99ecdaffa53188cda9adddc609ef0534d",
         "normalizedSha256": "31d12317990189a451c701510d4ffac99ecdaffa53188cda9adddc609ef0534d",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "sunpass": {
     "domain": "sunpass.com",
     "loginUrl": "https://www.sunpass.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/en/common/js/preloader.4.6.2.min.js",
         "type": "script",
         "sha256": "53428d5e6fdfb893387844b062c6c3b2b59fcb9b0d09fe485aa5fd849180f9cf",
         "normalizedSha256": "49410eb6f2b077bd015d88b0d1e927a8365807de09d95fdc3f0a9c36f89994b6",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/home/home.js",
         "type": "script",
         "sha256": "37d2aeb10e71be0c214343ed72996f720c1bb9f841af74e5ceb14b274fc1ba19",
         "normalizedSha256": "ba237f7f9fa95e57485d8e0426735a0048da68f7a2f6b882e32aea1eb35d3242",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/common/js/customScript.js",
         "type": "script",
         "sha256": "c0766ca1eff26ea08de49d4d5c46769b988a1cbd7e38c5918e151007f7241dc4",
         "normalizedSha256": "633342929431f685c38d9a6bd177e370bba3ae7f1a2780f7a104b32b6ea49d03",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_Incapsula_Resource",
         "type": "script",
-        "sha256": "bba9463b8ee340e22be46319fc09fa1ff896d83c9cd53b23afeac437640c56e2",
-        "normalizedSha256": "bba9463b8ee340e22be46319fc09fa1ff896d83c9cd53b23afeac437640c56e2",
-        "capturedAt": "2026-12-13"
+        "sha256": "cc4580fbc72c5348e0b7874dfd2e91200359050d26465d9575341b781cc3dd0a",
+        "normalizedSha256": "cc4580fbc72c5348e0b7874dfd2e91200359050d26465d9575341b781cc3dd0a",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/common/css/style.v2.min.css",
         "type": "stylesheet",
         "sha256": "74e7b0c8ed73f06d0dea4ae39c06d01b549607a690943feeedc4ccb926ced513",
         "normalizedSha256": "84537c13be2928dcc2f929c5cb6ba243794d14f47c7a960069b1220799bf4265",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/common/css/preloader.min.css",
         "type": "stylesheet",
         "sha256": "181dbf6444320d77ba2278f8dfde5fada04de238106645cb8b6d50aa9ea2f6cf",
         "normalizedSha256": "383e452077ebdaad66e045ac9d239feea7981c94c769a93bb36708700cf3065b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -2245,273 +2273,273 @@
   "fastrak": {
     "domain": "bayareafastrak.org",
     "loginUrl": "https://www.bayareafastrak.org/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/adrum/adrum-ext.54a9a330b6d789bd61edecd89332c15b.js",
         "type": "script",
         "sha256": "d9feb46cf586b7596846044f0aa1cad80ce48f05f533de13b1394760849c75d5",
         "normalizedSha256": "5374d9e4226390b42c1f71dbbdbc5d53e7994ab8f39287c666e34eb504b798ec",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/adrum-config.js",
         "type": "script",
         "sha256": "e4e4775ddc38fa759c81333c75aa2559e54e425696b31c61c63765ff731178e9",
         "normalizedSha256": "f4a686c90cc8a757f6b1a6ef00d685f3700471deb072fc95ee9da738e867c839",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/adrum/adrum.js",
         "type": "script",
         "sha256": "a49035b29ceba3953b6d439ded26c93d2e0927690faa93151be4342b558403dd",
         "normalizedSha256": "22159bba032ffd9fc5a336ca217398b8ba44aa868609e082dfe889b0a3751397",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/wp-emoji-config.js",
         "type": "script",
         "sha256": "c91ee26b0b85c73532493e459dd5eb7e3199a26a2d233075ee08a0e276fd3864",
         "normalizedSha256": "54dc605ef4f33c226db55ea1c6b03ef5093df8a86939469d292615348ce2c487",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/fastrak-scripts-js.js",
         "type": "script",
         "sha256": "7a783921bb767dc5ed972627eee461a9eb399399d3cf237e6eb1a0bf81e19476",
         "normalizedSha256": "6bead550e36bbaa165a90c785df3e0964d9ee33a7050d5563ed05362f634a3e7",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/language-switcher.js",
         "type": "script",
         "sha256": "529b730b5e10f97dacce67c00ef6d2c0992dc97d71faabb83ac6cee2a3eca786",
         "normalizedSha256": "78c338394bc2d189f9e1ceb2b688b6a59c80edb6df210244c7e29a6f66f16836",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/index.js",
         "type": "script",
         "sha256": "d4f1bea2385feec24440305e7fc12f0f0aef8be2938058a7023b95d61faa6b44",
         "normalizedSha256": "9e62cb792b5df732b7d28ecf67ceda85f12efeae5c655dea739848861e9edb28",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/view.js",
         "type": "script",
         "sha256": "0bd3172fe1921bb99d93ed06fc0816c41e736b0988bb2f2a915f50f1dbc953ac",
         "normalizedSha256": "0bd3172fe1921bb99d93ed06fc0816c41e736b0988bb2f2a915f50f1dbc953ac",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/vendor_v1.js",
         "type": "script",
         "sha256": "cd58267587681817bc3e642cbe875ffe26e5958341a15078d7f088168b4b99bf",
         "normalizedSha256": "d98f1f0901f5b598ec1fe7c51c059b34125a546fd4723e05b64dc5828d56aeba",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/scripts_v1.js",
         "type": "script",
         "sha256": "7b6fbb7102bc85e04f2c88582f68bca8bee8038b44cd52aca7b925ed17171386",
         "normalizedSha256": "59977f8338c9616ad2fe835d74473961bc632908b26a7489e84b2bc7723123dd",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_Incapsula_Resource",
         "type": "script",
-        "sha256": "add8b81cf185ded519535d4d1fb1a19456abc4c30a6bac4eceab7061262a4769",
-        "normalizedSha256": "add8b81cf185ded519535d4d1fb1a19456abc4c30a6bac4eceab7061262a4769",
-        "capturedAt": "2026-12-13"
+        "sha256": "4cae51d63d35853c1a22ec8bc4daf5090f2a7df8657c9a66f5da672f260660e5",
+        "normalizedSha256": "4cae51d63d35853c1a22ec8bc4daf5090f2a7df8657c9a66f5da672f260660e5",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/style.min.css",
         "type": "stylesheet",
         "sha256": "4ca7b615ba0edce2dfe2e47d7794b944d8adcf1a4d232c8997b8680ea339e7fc",
         "normalizedSha256": "fceebc16bbcba750bacaa3db3b21982e8039ca1ce54965e66625606845008909",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/style-main.css",
         "type": "stylesheet",
         "sha256": "3c09db4ca5e66ba147f26ebd352977e4fca60fdef4de64010220ab4a374a4b9d",
         "normalizedSha256": "eeef92c9bfb4cda3666364d0e6af7c4379e7e5efe40cff00525a07d41efdcbdd",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/search-forms.css",
         "type": "stylesheet",
         "sha256": "59e5a030e79af25d856529bf2b7cfae1c31c3d254aa91eb357e38e402fb0d1d2",
         "normalizedSha256": "198a898ff3e0901e768d518ba6682ca4025761c0a52e95928116be37c2d3df34",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/en/assets/js/results-page.css",
         "type": "stylesheet",
         "sha256": "02a8bc20ab6fdb04fabbfca1cb158797cebe58b335a9b195115e673dfc166cb7",
         "normalizedSha256": "b2ba9f8c8ea73195b43c11e2af6d072822b7965d224c19c8efe353cf77542b48",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "expresstoll": {
     "domain": "expresstoll.com",
     "loginUrl": "https://www.expresstoll.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/main-TKOE6G56.js",
         "type": "script",
         "sha256": "d351d1dfe0d3a9741d06a191a58dac0697f72bc8911881eb0cbd66500fa01fa2",
         "normalizedSha256": "7c6e5190b667b2af69b0a5b02ebc69fc2c4794bad47ba1c845e6ae075355a19d",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/styles-QNUKVQC5.css",
         "type": "stylesheet",
         "sha256": "98c1085d56fbd3d82ca71c87d7c4ba311afae77286006e4e2b1ae83e4ef18316",
         "normalizedSha256": "61bf1199d16696a02f99dc83e5f8d591762416cb320149b1abaac065a177327e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "ntta": {
     "domain": "ntta.org",
     "loginUrl": "https://www.ntta.org/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/modules/contrib/gtranslate/js/ln.js",
         "type": "script",
         "sha256": "ed773fbc76690a973c56a75c215e729bc18ea9546b101360dfe49dbe2afc0522",
         "normalizedSha256": "bd0c6dc3d17861146f963ee1d20166da8c4a4ac6df0fc6ae76839f8956ea09a3",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/core/assets/vendor/once/once.min.js",
-        "type": "script",
-        "sha256": "dfdc193efc9c6e25cd962238d6665b00396aefcbdfd73cfa76b507e2b6f2e245",
-        "normalizedSha256": "dfdc193efc9c6e25cd962238d6665b00396aefcbdfd73cfa76b507e2b6f2e245",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/core/misc/drupalSettingsLoader.js",
         "type": "script",
         "sha256": "0e1ed5d0614b059526f744086eae486ffc690b30a99f1cfd3350794908c4ba04",
         "normalizedSha256": "0e1ed5d0614b059526f744086eae486ffc690b30a99f1cfd3350794908c4ba04",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/core/misc/drupal.js",
         "type": "script",
-        "sha256": "43b0b476d12e423515346d110936ef66899acb163883dcf6824ba1357dd013a3",
+        "sha256": "c82eae37ddfe8571e50efa14174cfafaee9268d50e942075b7e591f0d62d608c",
         "normalizedSha256": "6bd7894db76608e87d46ba380e9739782f52c2d1fccec1a90a1692c419baeca9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/core/misc/drupal.init.js",
         "type": "script",
         "sha256": "f5cf87cb10bd82ad43bd3e055e0a8b914ac85ec006d5e82ae31cd71782342df2",
         "normalizedSha256": "a9c2385f23f4da98b0678ff120d5717c252aa3235aaa0b9b5739749ceebfa42b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/core/assets/vendor/once/once.min.js",
+        "type": "script",
+        "sha256": "dfdc193efc9c6e25cd962238d6665b00396aefcbdfd73cfa76b507e2b6f2e245",
+        "normalizedSha256": "dfdc193efc9c6e25cd962238d6665b00396aefcbdfd73cfa76b507e2b6f2e245",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/themes/custom/ntta/js/webflow.js",
         "type": "script",
         "sha256": "56ac58ea64965c8957861ba3342473c66e07e938f2c8fc4049aee11ca0f65d2f",
         "normalizedSha256": "7e89a4d1bc09cdcaf8849a331b6c8ea16ab83dace1fca5635498cca227240fe6",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/themes/custom/ntta/js/ntta.js",
         "type": "script",
         "sha256": "fc0dba15af729a6041c9cad4170c26118b236170fb2b55b198db8979e3205f0e",
         "normalizedSha256": "8203f3f933b37f5826318c857381e99558a4479dc03a8bd58aad48a53a96829e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/themes/custom/ntta/js/section.js",
         "type": "script",
         "sha256": "7ece889cab9c1b6e5081c41c891796be7eb590f03a74036a639b91df0fbfafc9",
         "normalizedSha256": "7ece889cab9c1b6e5081c41c891796be7eb590f03a74036a639b91df0fbfafc9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/themes/custom/ntta/js/calendar.js",
         "type": "script",
         "sha256": "2f2e6860f495dcd1da6ab5c7d859b5eaf4b2a042a2f3965f4852920486e16eb3",
         "normalizedSha256": "2f2e6860f495dcd1da6ab5c7d859b5eaf4b2a042a2f3965f4852920486e16eb3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/themes/custom/ntta/js/youtube.js",
         "type": "script",
-        "sha256": "4e6da34ec1540647a5e56940b1e3ec5e7f0912b8df4fefd3201e8df28b3b3dd7",
-        "normalizedSha256": "4b67763ca464a4e6e612bd049d0ca8d3102ba401bffa7303f7eb0169db9e540a",
-        "capturedAt": "2026-12-13"
+        "sha256": "7c1c7848caa05d54be943cfd741e22a0a80b74ae9c9bf283d4a6ba3f8bb800ef",
+        "normalizedSha256": "8cfadb55134a5f021e4d37dc363fe7c34b9ca8407782fef326eb09c7956c5e56",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/themes/custom/ntta/js/faq.js",
         "type": "script",
         "sha256": "960c2737f9ace44a78849adb9aae7d26c3017479aa72a20d2f479bbf74eeb81a",
         "normalizedSha256": "960c2737f9ace44a78849adb9aae7d26c3017479aa72a20d2f479bbf74eeb81a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/themes/custom/ntta/js/script.js",
         "type": "script",
         "sha256": "1f243be07a11b2ad31c7999863e7cea5d9b98992ab497db541a2739225acc205",
         "normalizedSha256": "d9d2757540f2fae05935ff2c21aaf55889317935949c634ad8de6a770d1628f5",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/modules/custom/ntta_main/js/anchor.js",
         "type": "script",
         "sha256": "38f2b8b5218471f91814d9dd622e85eb80864d341cbde8405f4af1cebcdb92cc",
         "normalizedSha256": "3dbd603968836a8fad70b9a48fd31e6a44e4f173e5e4bca79f4495d84b0d3232",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/modules/contrib/obfuscate_email/js/obfuscate_email.js",
         "type": "script",
         "sha256": "e829669817b0c6ff020e5e4ed5e33aa8d0363fb3988d23b98d33a01112291118",
         "normalizedSha256": "c68bbf1bdd4328efaa4fd4f2ce8d9ec371757c1978d4ab2ca6388f117904fd6b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/_Incapsula_Resource",
         "type": "script",
-        "sha256": "63f794c39ac42707ce75946d72d2fa26ce8b98d86efcd2168124ffa47862843e",
-        "normalizedSha256": "63f794c39ac42707ce75946d72d2fa26ce8b98d86efcd2168124ffa47862843e",
-        "capturedAt": "2026-12-13"
-      },
-      {
-        "path": "/modules/custom/ntta_main/css/builder.css",
-        "type": "stylesheet",
-        "sha256": "0637f5af92cf6f31d98b2370e79439e5138aeb4918ba14587c55a42bf29692b3",
-        "normalizedSha256": "2b81e37abff1d452844cd7f8e829cf65dee8715e56a2931d111018ecf825c79e",
-        "capturedAt": "2026-12-13"
+        "sha256": "fcb262e18bd3ddb8430fb2646dda72485118ecb8a0e01a7b7f6b5066e15a7b45",
+        "normalizedSha256": "fcb262e18bd3ddb8430fb2646dda72485118ecb8a0e01a7b7f6b5066e15a7b45",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/core/modules/system/css/components/align.module.css",
         "type": "stylesheet",
         "sha256": "0c2e3a7970d736a77b9c069b04dc19f6ef3051045ef546b7edd1ff8731c2acde",
         "normalizedSha256": "0c2e3a7970d736a77b9c069b04dc19f6ef3051045ef546b7edd1ff8731c2acde",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/core/modules/system/css/components/container-inline.module.css",
         "type": "stylesheet",
         "sha256": "ccbf78be3654e960477e90e268d70573a1b248585175c7e270ad616318d63f9a",
         "normalizedSha256": "ccbf78be3654e960477e90e268d70573a1b248585175c7e270ad616318d63f9a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/core/modules/system/css/components/clearfix.module.css",
         "type": "stylesheet",
         "sha256": "1e0007f285b4f53b08e35c0479f30b3c4e1b85f92d073d3fc133f914e52204c8",
         "normalizedSha256": "1e0007f285b4f53b08e35c0479f30b3c4e1b85f92d073d3fc133f914e52204c8",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
+      },
+      {
+        "path": "/core/modules/system/css/components/js.module.css",
+        "type": "stylesheet",
+        "sha256": "1ae3dee35d8d85813ae71c73975b442400f6eb5ebcb5f82038a986d12e414344",
+        "normalizedSha256": "1ae3dee35d8d85813ae71c73975b442400f6eb5ebcb5f82038a986d12e414344",
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -2532,154 +2560,154 @@
   "canadapost": {
     "domain": "canadapost-postescanada.ca",
     "loginUrl": "https://www.canadapost-postescanada.ca/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/cpc/assets/cpc/css/lib/normalize.css",
         "type": "stylesheet",
         "sha256": "7ee8d6c9a9e632ce12cd03615ec4c59c98f2070797cdea0721edf2c18c483258",
         "normalizedSha256": "db70be7d62272b669886d15f13446251c8e86c0be833ca07571fcfceb8e9942b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cpc/assets/cpc/css/lib/foundation/foundation.min.css",
         "type": "stylesheet",
         "sha256": "ae9b5013bcb7ad1ee4fc6fe62ec12e0a001751cd033b2081f1d7fad9e22cca44",
         "normalizedSha256": "ae9b5013bcb7ad1ee4fc6fe62ec12e0a001751cd033b2081f1d7fad9e22cca44",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cpc/assets/cpc/css/errorpage.css",
         "type": "stylesheet",
         "sha256": "0d51f5190054a38775501532de4980046ea9ccdb057e2f5dd9dd71b6f906157e",
         "normalizedSha256": "d425b6e1cacebc0a058b8756d4fb8c51c2ee8a4afd79599ecb1462d2f95c7044",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/cpc/assets/cpc/css/cpc-campaign-1802.css",
         "type": "stylesheet",
         "sha256": "b1d36ceefa7de3cfbf53e64ee54bef431816f9b09d60dc1f3086798f8a703207",
         "normalizedSha256": "4a005502e3f5ab4e9f2223d8bb8187ca1a87b3c99df934714986102175a06102",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "correos": {
     "domain": "correos.es",
     "loginUrl": "https://www.correos.es/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/etc/clientlibs/correoslibs/correos-ui-kit.js",
         "type": "script",
         "sha256": "ef32d6996da4d363d5841aeacf0b6b6f05d787129ac2175e925616e2f74f6a0d",
         "normalizedSha256": "a1146b43c3b2f351cad389fed16a5508e371a794f93e0136850c0dada5a45d64",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc/clientlibs/correoslibs/correos-ui-kit.esm.js",
         "type": "script",
         "sha256": "ce910226d1968e70b7d512f367a6f7950ac84e604e4d206814ce05637630b5d8",
         "normalizedSha256": "ce910226d1968e70b7d512f367a6f7950ac84e604e4d206814ce05637630b5d8",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc/clientlibs/comunlibs/arq-ui-kit.js",
         "type": "script",
         "sha256": "a43e94813bae772624b59a0c2e4518ea9b951ade44663ad461dd8db2a00d4162",
         "normalizedSha256": "173736b2b2deb5281184f4ff317a46aa316e12d17d67cd1452762d4e9307df92",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc/clientlibs/comunlibs/arq-ui-kit.esm.js",
         "type": "script",
         "sha256": "1a563bae97deed62bf8616fcc501ca0702076f42d2aaccd0ea8ff8bdff4ff1fe",
         "normalizedSha256": "1a563bae97deed62bf8616fcc501ca0702076f42d2aaccd0ea8ff8bdff4ff1fe",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/correos/clientlibs/clientlib-dependencies.min.d41d8cd98f00b204e9800998ecf8427e.js",
         "type": "script",
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "normalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/correos/clientlibs/clientlib-skip-link.min.87ccc3ea287c84af7c71faba3981e8f0.js",
         "type": "script",
         "sha256": "7fb1a21e2f81717dc9ab8078d59da4b1d8dfc0e873073343816378782a654e6c",
         "normalizedSha256": "fc6a54aad81882b143f56546a47b8157ba2d8af45498311add69ee6767f60a31",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/correos/clientlibs/clientlib-site.min.d41d8cd98f00b204e9800998ecf8427e.js",
         "type": "script",
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "normalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/correos/clientlibs/clientlib-provider-correosid.min.ed8e3f9c92c02f27ac1f60e6503eb3e8.js",
         "type": "script",
         "sha256": "1a8c9179d1d4fef9308485f10fc5a296254604b7b02f449f0c325d704fe9d1fc",
         "normalizedSha256": "7b6a410c08b2ef2e82b641b8dc96549c906412d4580b7c67da3f98e7fb413869",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.min.c8339545b501e3db3abc37c9a4cc2d6e.js",
         "type": "script",
         "sha256": "92d073266fa1635515cc1edfedeed97640fada116ccbe3778aaa6405b4629825",
         "normalizedSha256": "f67e3148499cccfcf15ac2e04ae25bfc4462fb464f093966ae3f934e8a02f350",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/correos/clientlibs/clientlib-base.min.feb344e1e9ce6d28711e600e19366ba4.js",
         "type": "script",
         "sha256": "fd86dcb956c6779c750597f196a4eb7f1c82bf35e01d458cd903cef0ea218a0b",
         "normalizedSha256": "9275a7bdc9b9cf046f3ccdf77790baf6b75adb329cfff26461afe5c495fe9468",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc/clientlibs/correoslibs/correos-ui-kit.css",
         "type": "stylesheet",
         "sha256": "e77781f42c97db74afb7091f618244181074f681feeaf52c5ff05422b2566a00",
         "normalizedSha256": "99240a222030439b7826ed659dc962927d3fb5f9604a293677de80abb65d2331",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc/clientlibs/comunlibs/arq-ui-kit.css",
         "type": "stylesheet",
         "sha256": "e1611074be24bc9295ac820aedd413b19f74e17bd4031f5f2d6bc01e99abe0c3",
         "normalizedSha256": "9ab6f97989ec3e2be11b3d767e9c7f45531367f8979aad1ef62ae0db5301ed2a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/correos/clientlibs/clientlib-base.min.7d250654d6a4ba422176cd385b93bb36.css",
         "type": "stylesheet",
         "sha256": "ef97da6cf0edb5675ac1bb4e4bd2423364d53095ffda554de953e0f7726de71a",
         "normalizedSha256": "902be127e0421e5f056b36d0269a4d47ee66711dea10193b7db8f7652361fb15",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/correos/clientlibs/clientlib-dependencies.min.d41d8cd98f00b204e9800998ecf8427e.css",
         "type": "stylesheet",
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "normalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/correos/clientlibs/clientlib-site.min.d41d8cd98f00b204e9800998ecf8427e.css",
         "type": "stylesheet",
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "normalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/etc.clientlibs/correos/clientlibs/clientlib-skip-link.min.1cfce4f087ec122a6f0eaabc74834f8d.css",
         "type": "stylesheet",
         "sha256": "1ef1ba4c3d2d606b75e4d3674eba870428374e32f22e469c3555f5c93838e2ec",
         "normalizedSha256": "8e198b997906ba96bb1a123cf0b305d23c91ed6930028da6b9a249edcd2fbbee",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -2700,203 +2728,203 @@
   "telegram": {
     "domain": "telegram.org",
     "loginUrl": "https://www.telegram.org/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/js/main.js",
         "type": "script",
         "sha256": "cd76e186bca4baa7b41d94c367295cb219ead4886d67c3ef0d7d51ddc38881c4",
         "normalizedSha256": "2be78cc9ec0b6d60857989530a4d3cfa9b3f88069819281c6df2b5fe7be5bd4d",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/js/tgsticker.js",
         "type": "script",
         "sha256": "df204764ab3ecf3d6ef9dd2daf74fa8f492da6ac4acb06cc620eabca485e09da",
         "normalizedSha256": "07530c85aab97786b7f2a860e3c03d14c4f29a8d10d3ccb230697378eb3aee06",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/js/main-theme.js",
         "type": "script",
         "sha256": "0cf24b6eaaf0cf09dbc85e1d199f5f83f56814ffb15ca9b9df0201cec689f8b0",
         "normalizedSha256": "14f58d348cd20e11d777c03a0e4daaa11b0f09ab86da60c5df5ed206d43c4005",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/css/telegram.css",
         "type": "stylesheet",
         "sha256": "285f82d5358c5e16829be461edc2b0d6a706947b21b9db5e9ce31c706ea0d2fe",
         "normalizedSha256": "3bac7ab8af681b77c7ade1e52e00ca41f6324f0debc056bae20696f1bf2c5716",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/css/telegram-theme.css",
         "type": "stylesheet",
         "sha256": "342b43894e69ca432f4d72662e162d709f182f3f87a3effd7dc2a9910dcd97ed",
         "normalizedSha256": "a53effd44ab7c31f13d83d341bacf72ef5c4127279cc1c673b9ba30700197d77",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "microsoftonedrive": {
     "domain": "onedrive.com",
     "loginUrl": "https://www.onedrive.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/Content/error.css",
         "type": "stylesheet",
         "sha256": "b21c849768f1bcf2906a0550a92161ce132b9e64ff95fbee21129234c1f58c13",
         "normalizedSha256": "21d1b1208f6dcffa5a232cd786aee854f01a8f0753079ee7af544fa5183c76ae",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
   "plesk": {
     "domain": "plesk.com",
     "loginUrl": "https://www.plesk.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/wp-content/plugins/wp_glossary/assets/js/mixitup.min.js",
         "type": "script",
         "sha256": "16750fd8712bf8b9ec03897561f94dde9ad564848bc0ab36141ed7f7f7dd3c11",
         "normalizedSha256": "9c3f0bb2aa59466712682a30003c713f4814a7f03ecd8ce7263e75c07b4dc349",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/wp_glossary/assets/js/scripts.js",
         "type": "script",
         "sha256": "d4a7e8bc801e4a500c1dccae782223707628912d310712223aa92820fde1e862",
         "normalizedSha256": "20611374c4dddd1202092bf0c70ed91ac896043676cccb59a7f4d12e65c0898a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/elementor/assets/js/chunks/section-stretched-section.min.js",
         "type": "script",
         "sha256": "234201e19453b4a7ed9678ec3b2e8354f1d1c2a7b264c4f072b6a645b6d15499",
         "normalizedSha256": "234201e19453b4a7ed9678ec3b2e8354f1d1c2a7b264c4f072b6a645b6d15499",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js",
         "type": "script",
         "sha256": "b988fa9f49a827ea9e370928141eea3bbc6de3bb8ba09be948ae80352c3a906d",
         "normalizedSha256": "8bc9f4ef357132d5e05b00ad41fe54098bf913f6aee2b8ddbe7bdc78b34294b0",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js",
         "type": "script",
         "sha256": "4bafd11c752be817df7d0a1bf792465c6198e5d957700e64fb6263affb784f1f",
         "normalizedSha256": "e358c7480df96492045f3def51ff0996bbe031048b62a74a0ce61dc029f24ce1",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/mu-plugins/plesk-geo/assets/geodata.js",
         "type": "script",
         "sha256": "df4bbf2ed43c86b08870e14a7542256b2871b24d8051b07e9fe010917b1ea082",
         "normalizedSha256": "fa1e70b3f2f9ee560d8c18878a95f1da299750a31921e343aa2359234fd2231a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/dynamicconditions/Public/js/dynamic-conditions-public.js",
         "type": "script",
         "sha256": "751d5192326ddefce3e87157f7c9355217cdad7b4a969b5dd3161b4453671389",
         "normalizedSha256": "a41e9bfd0dc72786a8186a96f49458810a1d5a1519c3e0b5fe6e5043920712ee",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/themes/blocksy/static/bundle/main.js",
         "type": "script",
-        "sha256": "321e8f3c25b3290bd8385f87d2d9a33d86ed7e1dcfd3025d30b20aabcfa6a36c",
-        "normalizedSha256": "b7b719ed45dc56e8ea80ab7ceb52c408e6667cc04fbcb80cc31897decc560876",
-        "capturedAt": "2026-12-13"
+        "sha256": "f03e99cacd7a8d2602d5594189066134abc85b74ddc3a5a640a352eaaa2bcca3",
+        "normalizedSha256": "d5c127406e55114135cc2b640f5b87e2966b5211fb8cd000cb75ddb717dd310c",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-includes/js/dist/hooks.min.js",
         "type": "script",
         "sha256": "fc774906082b59dedcfc55b8ef127783b6d056578ff4586a8ebbdb81bbe286f1",
         "normalizedSha256": "5931ae064a1d9fdc97d172e893baec0e874d4a068d16920afdca1556a5f9ec63",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/jet-menu/assets/public/js/jet-menu-public-scripts.js",
         "type": "script",
         "sha256": "28fa6200cf19759ece553fe52de5713c636945826f9fdb1773bef32a202d58e3",
         "normalizedSha256": "28fa6200cf19759ece553fe52de5713c636945826f9fdb1773bef32a202d58e3",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/jet-popup/assets/js/lib/jet-plugins/jet-plugins.js",
         "type": "script",
         "sha256": "d98bdd8d9c4da34ca6f4639dbccbfd3d45154788793091ef016384411c97759f",
         "normalizedSha256": "d98bdd8d9c4da34ca6f4639dbccbfd3d45154788793091ef016384411c97759f",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/jet-elements/assets/js/lib/anime-js/anime.min.js",
         "type": "script",
         "sha256": "06ec6b51daffe18a33b502f14fac6674eea1490c3677a06d054635a6d78676ce",
         "normalizedSha256": "e33f08609bbd32632252228d8dae8859b46b9986526fff9ec4145f764da2ee0b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/jet-popup/assets/js/jet-popup-frontend.js",
         "type": "script",
         "sha256": "fb317f58a8d5ae144bde0420b09a2901fef9f88363783a32b25d0a808c189f28",
         "normalizedSha256": "c007d996343811d7d471ad8431abe51dc5b46ed4dfaacfc7b4cd740b7bf63b75",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/elementor/assets/js/frontend-modules.min.js",
         "type": "script",
         "sha256": "37c4c5a484d96ba34eb3c2b348efaf894a0d8e1e9113d61e7ed8badeb7d82a61",
         "normalizedSha256": "58a05a4bbe2953a6e4ae539cf1b7e9409e074fbd54829977f0a796b3a6d4f810",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/elementor/assets/js/frontend.min.js",
         "type": "script",
         "sha256": "486dcea926251f1c2c401e9b3bf5b96a59d39c0d4691ecaffa5953a9db0f0333",
         "normalizedSha256": "65ab28973f9663ae24aadd5382ef78f0300ebc0729d5eebab81fa86b9c80814a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/themes/plesk-be/assets/js/script.js",
         "type": "script",
         "sha256": "790f842c4064bb1c5ddddcdb4edd3d1a30a7c17780eaf8c438e15cb157ae306e",
         "normalizedSha256": "db21dc073d1f59942173d96bce9c8d396cdf9e326eac0a7c0a5b241e9b8b002e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/themes/plesk-be/assets/js/ada_chatbot_widget.js",
         "type": "script",
         "sha256": "a4ac9cf84333f4bb2689398fbeb537bf34735909438298ac97b410596e64fb72",
         "normalizedSha256": "29587ab926a2eed5eb4c61c52915ed68675208a33cc849509d35072391aa6fde",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/jet-elements/assets/js/lib/tweenjs/tweenjs.min.js",
         "type": "script",
         "sha256": "34a26c4697ab3c9984db1b96fa6bc57c52ae6b9619a396841416a8f6c97a802b",
         "normalizedSha256": "6da8276a726b41f8843785b934a0d1d826959a886663002ae9714cf55f50a4f5",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-content/plugins/jet-elements/assets/js/jet-elements.min.js",
         "type": "script",
         "sha256": "947e0190267a28493bdd6eb8f788f17444eca6df88478af0f46c6dedabee7e08",
         "normalizedSha256": "947e0190267a28493bdd6eb8f788f17444eca6df88478af0f46c6dedabee7e08",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wp-includes/js/dist/i18n.min.js",
         "type": "script",
         "sha256": "5083905862c2b7aa8a84c4f2313d359d2288fb25fbe1ff577fa7325eff2ed2d9",
         "normalizedSha256": "7233fe284fd709c13c1545e93b5f9a533e7ed26364fd3deff3d99778dded07ce",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -3057,147 +3085,147 @@
   "ezdrivema": {
     "domain": "ezdrivema.com",
     "loginUrl": "https://www.ezdrivema.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
         "path": "/WebResource.axd",
         "type": "script",
         "sha256": "40732e9dcfa704cf615e4691bb07aecfd1cc5e063220a46e4a7ff6560c77f5db",
         "normalizedSha256": "e6389ca122dabecf09cb0193457a0d3461eacec293e35daf29dcd16344fc190e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/ScriptResource.axd",
         "type": "script",
         "sha256": "66b804e7a96a87c11e1dd74ea04ac2285df5ad9043f48046c3e5000114d39b1c",
         "normalizedSha256": "805133a9743663fbdea2928713d61182320917ee8cbde1e4405785494d4e72e5",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/ScriptResource.axd",
         "type": "script",
         "sha256": "398cdf1b27ef247e5bc77805f266bb441e60355463fc3d1776f41aae58b08cf1",
         "normalizedSha256": "278cdf2842b6e6c3cd0778ac9d800de7ddafae0c7bc8e4d3690ae67bf71e9299",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/js/dnn.js",
         "type": "script",
         "sha256": "610743f3b7c4c5ab371cffe9539657ad2fc913ac5b5e3edcbe05115aaa71b2bd",
         "normalizedSha256": "610743f3b7c4c5ab371cffe9539657ad2fc913ac5b5e3edcbe05115aaa71b2bd",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/js/dnn.modalpopup.js",
         "type": "script",
         "sha256": "3afa39e97603d96b1f26c83f4810ee8a12b4e044689c63a910a3570d8a7f469b",
         "normalizedSha256": "3afa39e97603d96b1f26c83f4810ee8a12b4e044689c63a910a3570d8a7f469b",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/js/dnncore.js",
         "type": "script",
         "sha256": "6d618705bb99d254e258f29b786aa2ab7f91a18ef9a571921d7b1363cf79abca",
         "normalizedSha256": "6d618705bb99d254e258f29b786aa2ab7f91a18ef9a571921d7b1363cf79abca",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Resources/Search/SearchSkinObjectPreview.js",
         "type": "script",
         "sha256": "fed4245292fd5de42c2ad6a7e1152c437f13ad7b715a0d0043f029317b93f4a4",
         "normalizedSha256": "807a9f336a0a0ac93af6b7c1225890a5c1ed8fad0de32845cd118e2fa8fe188e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/js/dnn.servicesframework.js",
         "type": "script",
         "sha256": "0ae6a170dc9f4e2026a5ad7093d84a5dfd3b6d434cdb0defb0bce0ed0db2fd8d",
         "normalizedSha256": "78e9da001dffe41ac22a329bb6a2de3f2761fd49519c37daae8eca21d81cf800",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/_default/Skins/Forward/StandardMenu/StandardMenu.js",
         "type": "script",
         "sha256": "b8bf176174e76c44c02e3082494e7d9e26cea477b4f919eab4b6593a2387ce1c",
         "normalizedSha256": "11995c6f3f02d962b134391618b91ee52a56f1f0a81e7acff161510108f33f4a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/_default/Skins/Forward/js/compressed1.js",
         "type": "script",
         "sha256": "990ad3612b83d9eb73c05140479987c439b026781822b11d488b4d351899190e",
         "normalizedSha256": "8dda69b3bc68d7b4859991b658aae19d24a0911c8be9fad35796d15fa51bcf76",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/_default/Skins/Forward/js/skin.min.js",
         "type": "script",
         "sha256": "37e0235c4ecd4fd62c84a57e608e3f219374443bd72670bf0911c937d8f1e4e2",
         "normalizedSha256": "82bdbb4d3e3c997a3c51387580b0e6d93b14608b196ff0ca9da4aad63a841bf7",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/0-System/dnn-css-variables.css",
         "type": "stylesheet",
         "sha256": "c63d206799f80da948e36610325d2002efd2e421b72e167d458aa5c9aea325d4",
         "normalizedSha256": "ece502fe68ffb5e24d7849be625befd990e5b54ad9337e1281e56a9400c8316e",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Resources/Shared/stylesheets/dnndefault/10.0.0/default.css",
         "type": "stylesheet",
         "sha256": "bc4035541d8ffed42b2781a6efbe7a560cf6acea55f21ee6f805e32beb017f2d",
         "normalizedSha256": "d02eef9439a05d5afddb6355fab0aba948764bd0482c80bf6396d43af707aa16",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/_default/admin.css",
         "type": "stylesheet",
         "sha256": "7da4efcca438a9c01e1773cb3925a226b29bed344c43ef9d80b96dc3236dca40",
         "normalizedSha256": "7d29f52259fa203025ed5ba6bcd385a4e2d847344f3ab7ca04e8b1fc639cdb9a",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Resources/Search/SearchSkinObjectPreview.css",
         "type": "stylesheet",
         "sha256": "b642b9210a96ab6280ada48b3768fc65da4c3cd6c7bf061074107d965d4ec208",
         "normalizedSha256": "116d6a5bea924b74fbb68cd79cff04037c0bb4029b8aa7845a98e6caea362bb9",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/_default/Skins/Forward/skin.css",
         "type": "stylesheet",
         "sha256": "a8c132d45040e3076b8708f47b516fbdad5eefc22af8fe01138d31934e82b22b",
         "normalizedSha256": "dead2d5d6c391ac5d4b786b1c7080691c3809e8d1d8db918150b2577504c35e5",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/_default/Containers/Forward/container.css",
         "type": "stylesheet",
         "sha256": "6034bd9a4cb11754e857a0b08d894def748fbafc0c682f2af37f966763c24c81",
         "normalizedSha256": "873727d7b3c6c6310150f192b2f2d372701d10f29b4847a0aba62b6d689920f6",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/0/portal.css",
         "type": "stylesheet",
         "sha256": "f08d3e42304158a18f836c91cc00bc2af00597c847a951d9c245aea52538b4c8",
         "normalizedSha256": "3690ab4dcb8d656d220b7917c255ee4030ffdb27baa9afcdee5eff37b921f432",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/_default/Skins/Forward/CustomStyle.min.css",
         "type": "stylesheet",
         "sha256": "d8810395a853ee104bbb16a9c660a5390ef69e518869a0457e7ee2f2c3e33c16",
         "normalizedSha256": "d1e9769882dcc302bce5a9f7a50875057d70a7dbfd66a45d67bf5bc463312008",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/Portals/_default/Skins/Forward/commonparts/Footer1.min.css",
         "type": "stylesheet",
         "sha256": "672f7efa51b19b2af6a731429c32ce3d707e57062f48ef68e3b4faf8b4171f2c",
         "normalizedSha256": "672f7efa51b19b2af6a731429c32ce3d707e57062f48ef68e3b4faf8b4171f2c",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -3267,14 +3295,14 @@
   "metamask": {
     "domain": "metamask.io",
     "loginUrl": "https://portfolio.metamask.io/",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
-        "path": "/assets/index-UdFs3pYP.js",
+        "path": "/assets/index-CxsIkoOw.js",
         "type": "script",
-        "sha256": "32b8dfcef4630f5b473e8e893835e7badd3954089ca621b142b5debab38a9a37",
-        "normalizedSha256": "73aaa3c08ecd48c6ef294b514fdb9738e6fd05a4e49495b083887598fd94edef",
-        "capturedAt": "2026-12-13"
+        "sha256": "e636c7d9f7f6844e53eea067c6cc66b49393ac86d0d5a9a2561cd2032f7d735f",
+        "normalizedSha256": "5ff8ad30da96a224f3fe2012633feacea8ce1c3f62d42150dcabbab3efbe0fee",
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -3400,35 +3428,35 @@
   "costco": {
     "domain": "costco.com",
     "loginUrl": "https://www.costco.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
-        "path": "/ruxitagentjs_ICA15789NPRTUVXfqrux_10349261020121938.js",
+        "path": "/ruxitagentjs_ICA15789NPRTUVXfqrux_10351261123132658.js",
         "type": "script",
-        "sha256": "814c2ad32741b49549b8fdb940cd8319a1be810d2bc07e25b9cd73ed2ebaf365",
-        "normalizedSha256": "c88bc134fcc4cdf23aa57952f87fc1ed7b5e9ebe47f08ab8aa9f2175f1cce680",
-        "capturedAt": "2026-12-13"
+        "sha256": "1588413f6f4cae6d2007ef613006fbcdbac3984363740b219876ae3961757086",
+        "normalizedSha256": "6b9ff29ca08d76fddd05f35339a97e6cd2c4ffcd10fbba299c28a6563de1acf7",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/149e9513-01fa-4fb0-aad4-566afd725d1b/2d206a39-8ed7-437e-a3be-862e0f06eea3/p.js",
         "type": "script",
-        "sha256": "b300dc820ff2863129dfe77c772eb77533517289dfd5360aac83f3b43fe4c38b",
-        "normalizedSha256": "645d97b1feba75fd7ca87b0d7a58ba8d0d78b262c9870e40087eb06aed7c1e8f",
-        "capturedAt": "2026-12-13"
+        "sha256": "19e15a52d6ce6dd2a30aa1db6c3dfab9189a9df7ec6dcdba0856d6c0e31f33c6",
+        "normalizedSha256": "910813c5e813e25e4aed722a54debd200f707b973f9f8ac94fe796a14d27af80",
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wcsstore/builds/3.0.108010.0/RWDStaticAssets/js/built/global.module.min.js",
         "type": "script",
         "sha256": "08da8a8f69fa20255ce468fc93ee3c5aec4cd9bdecf13b8e4d92548dafb29fbc",
         "normalizedSha256": "f40f67493b8ae85cde855bd17d5b972f2d6c07d79888a012400767ab3d3b47ca",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       },
       {
         "path": "/wcsstore/builds/3.0.108010.0/RWDStaticAssets/js/built/browse.module.min.js",
         "type": "script",
         "sha256": "dc1b9e9bd02c5027ff47798b70a5f3a16a564065629d43af364669ac21bc288b",
         "normalizedSha256": "db3d3def9c183969303ce0cc95ac076429e60fcc50f4fb26221be5314bad8a76",
-        "capturedAt": "2026-12-13"
+        "capturedAt": "2026-12-20"
       }
     ]
   },
@@ -3456,14 +3484,14 @@
   "target": {
     "domain": "target.com",
     "loginUrl": "https://www.target.com/login",
-    "capturedAt": "2026-12-13",
+    "capturedAt": "2026-12-20",
     "resources": [
       {
-        "path": "/tg4t/8BUyRb7P_lEatU8MEPvMyl95Id4MDYCU0NNmo1Ui8KXJlA",
+        "path": "/tg4t/8BUyRb7P_lEatU8MEPvMyl95Id4MDYCU0NNmo1UirqXJlA",
         "type": "script",
-        "sha256": "0cef6a81459160ec380f81a4299a7e127ec8b76d020dbfd47b8dfad41d2761f1",
-        "normalizedSha256": "97c71684561a3ba4f1d1596d78017dc202826f94e5e0125d0a8223b0a5d5fb74",
-        "capturedAt": "2026-12-13"
+        "sha256": "dcacffbc377dc1f986d299fbbef55970052d23baeac4e425dbd0ed742973c82e",
+        "normalizedSha256": "643713adffcaba05a4b1c95af1e45848e039e0dec0b20dc528b527ca0e9711c9",
+        "capturedAt": "2026-12-20"
       }
     ]
   },
