@@ -1,18 +1,18 @@
 {
   "_meta": {
-    "compiledAt": "2026-12-24T07:56:58.791Z",
+    "compiledAt": "2026-12-25T08:13:19.180Z",
     "sources": [
       "https://github.com/sublime-security/static-files/blob/master/suspicious_tlds.txt",
       "https://github.com/sublime-security/static-files/blob/master/free_subdomain_hosts.txt",
       "https://github.com/sublime-security/static-files/blob/master/self_service_creation_platform_domains.txt",
       "https://github.com/sublime-security/static-files/blob/master/free_file_hosts.txt",
       "https://github.com/sublime-security/static-files/blob/master/url_shorteners.txt",
-      "https://github.com/sublime-security/static-files/blob/master/disposable_email_providers.txt",
       "https://github.com/sublime-security/static-files/blob/master/free_email_providers.txt",
       "https://github.com/sublime-security/static-files/blob/master/suspicious_content.txt",
       "https://github.com/sublime-security/static-files/blob/master/suspicious_subjects.txt",
       "https://github.com/sublime-security/static-files/blob/master/suspicious_subjects_regex.txt",
       "https://github.com/sublime-security/static-files/blob/master/file_extensions_macros.txt",
+      "https://github.com/sublime-security/static-files/blob/master/disposable_email_providers.txt",
       "https://github.com/sublime-security/static-files/blob/master/file_extensions_common_archives.txt"
     ]
   },
