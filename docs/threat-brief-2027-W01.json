@@ -1,0 +1,17 @@
+{
+  "week": "2027-W01",
+  "generated_at": "2027-01-01T21:53:07.960Z",
+  "total_detections": 0,
+  "prev_week_detections": 0,
+  "top_brands": [],
+  "phishkit_families": [
+    {
+      "Total queries executed": 1,
+      "Rows read": 2,
+      "Rows written": 0,
+      "Database size (MB)": "159.40"
+    }
+  ],
+  "tld_abuse": [],
+  "local_coverage": null
+}
